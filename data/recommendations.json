@@ -2057,152 +2057,6 @@
   "aufgenommen_am": "2026-10-30"
  },
  {
-  "id": "r-B007AGMCEY",
-  "asin": "B007AGMCEY",
-  "titel": "Sommerfest",
-  "autor": "Frank Goosen",
-  "sprecher": "Frank Goosen",
-  "begruendung": "Nach „Radio Heimat“ noch mehr Goosen: Hier verkauft Stefan das Elternhaus in Bochum, bevor er zum Sommerfest zurückkehrt – leise und warmherzig erzählt, genau der ruhige Ruhrpott-Ton für einen entspannten Abend.",
-  "tags": {
-   "genres": [
-    "Belletristik"
-   ],
-   "stimmung": [
-    "warmherzig",
-    "nachdenklich"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Ruhrpott",
-    "Familie"
-   ],
-   "anlass": [
-    "zum Einschlafen"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": null,
-  "audible_url": "https://www.audible.de/pd/B007AGMCEY",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-01"
- },
- {
-  "id": "r-3864845246",
-  "asin": "3864845246",
-  "titel": "Kein Wunder",
-  "autor": "Frank Goosen",
-  "sprecher": "Frank Goosen",
-  "begruendung": "Bochum, Berlin und der letzte Sommer vor der Wende: Goosen erzählt von einer ersten großen Liebe – ruhiger und zärtlicher als seine Live-Programme, aber mit demselben Ruhrpott-Blick wie in „Radio Heimat“.",
-  "tags": {
-   "genres": [
-    "Belletristik"
-   ],
-   "stimmung": [
-    "warmherzig",
-    "nostalgisch"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Ruhrpott",
-    "Beziehung"
-   ],
-   "anlass": [
-    "zum Einschlafen"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": null,
-  "audible_url": "https://www.audible.de/pd/3864845246",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-01"
- },
- {
-  "id": "r-B0BS6LG5HG",
-  "asin": "B0BS6LG5HG",
-  "titel": "Spiel ab!",
-  "autor": "Frank Goosen",
-  "sprecher": "Frank Goosen",
-  "begruendung": "Förster soll beim Training einer Bochumer Jugendfußballmannschaft helfen – Goosen mixt Fußball und Vater-Sohn-Beziehung mit demselben trockenen Witz wie in „Radio Heimat“, diesmal mit Ball.",
-  "tags": {
-   "genres": [
-    "Belletristik"
-   ],
-   "stimmung": [
-    "warmherzig",
-    "witzig"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Sport",
-    "Familie"
-   ],
-   "anlass": [],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": null,
-  "audible_url": "https://www.audible.de/pd/B0BS6LG5HG",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-01"
- },
- {
-  "id": "r-B004UW0VYE",
-  "asin": "B004UW0VYE",
-  "titel": "Indiskret",
-  "autor": "Frank Goosen",
-  "sprecher": "Frank Goosen",
-  "begruendung": "Goosens zweites Soloprogramm, schamlos privat über Kindheit und Chaos im Schatten von Ilja Richter – der nächste Live-Abend, nachdem „Radio Heimat“ dir die ruhigere Seite von ihm gezeigt hat.",
-  "tags": {
-   "genres": [
-    "Comedy"
-   ],
-   "stimmung": [
-    "witzig"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Familie",
-    "Alltag"
-   ],
-   "anlass": [],
-   "form": "Bühnenprogramm"
-  },
-  "aehnlich_wie": null,
-  "audible_url": "https://www.audible.de/pd/B004UW0VYE",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-01"
- },
- {
-  "id": "r-B0F1FXWX2J",
-  "asin": "B0F1FXWX2J",
-  "titel": "Die Kleffmanns",
-  "autor": "Jochen Malmsheimer, Guntmar Feuerstein",
-  "sprecher": "Jochen Malmsheimer, Guntmar Feuerstein, Franziska Mense-Moritz, Carla Feuerstein",
-  "begruendung": "Sonntags raus ins Grüne: In diesem kurzen Familien-Hörspiel rüstet sich die Familie Kleffmann zum wöchentlichen Ausflug – warm und trocken komisch, genau im Ton von „Halt mal, Schatz“.",
-  "tags": {
-   "genres": [
-    "Hörspiel",
-    "Comedy"
-   ],
-   "stimmung": [
-    "witzig",
-    "familiär"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Familie",
-    "Alltag"
-   ],
-   "anlass": [
-    "zum Einschlafen"
-   ],
-   "form": "Hörspiel"
-  },
-  "aehnlich_wie": "B09ZYSFJGH",
-  "audible_url": "https://www.audible.de/pd/B0F1FXWX2J",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-01"
- },
- {
   "id": "r-B0HN8VKMH1",
   "asin": "B0HN8VKMH1",
   "titel": "Manfred Krug. Ich habe nicht viel erwartet",
@@ -5776,5 +5630,151 @@
   "audible_url": "https://www.audible.de/pd/B018U253CY",
   "regal": "geschmacks-match",
   "aufgenommen_am": "2026-11-29"
+ },
+ {
+  "id": "r-B0GY4GWHLX",
+  "asin": "B0GY4GWHLX",
+  "titel": "Freddy und Flo 4: Advent, Advent, der Wichtel rennt!",
+  "autor": "Maria Kling, Tina Kraus",
+  "sprecher": "Marc-Uwe Kling",
+  "begruendung": "Der vierte Freddy-und-Flo-Fall, pünktlich zur Adventszeit erschienen und wieder von Marc-Uwe Kling gelesen – nach den ersten drei Bänden ist die Geisterhaus-Familie bei dir schon bestens bekannt.",
+  "tags": {
+   "genres": [
+    "Kinder"
+   ],
+   "stimmung": [
+    "witzig"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Familie",
+    "Abenteuer"
+   ],
+   "anlass": [
+    "mit den Kindern"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B0CW9WXKDF",
+  "audible_url": "https://www.audible.de/pd/B0GY4GWHLX",
+  "regal": "lieblingsautor",
+  "aufgenommen_am": "2026-11-30"
+ },
+ {
+  "id": "r-B0HQPK3HG9",
+  "asin": "B0HQPK3HG9",
+  "titel": "Wo ist Stieglitz?! Der zweite Fall",
+  "autor": "Kai Magnus Sting",
+  "sprecher": "Kai Magnus Sting",
+  "begruendung": "Der zweite Stieglitz-Fall von Sting – dieselbe alberne Hörspiel-Parodie wie im ersten Teil, nur mit einem neuen Rätsel um den verschwundenen Vogel.",
+  "tags": {
+   "genres": [
+    "Hörspiel"
+   ],
+   "stimmung": [
+    "witzig"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Ruhrpott",
+    "Krimi-Fälle"
+   ],
+   "anlass": [],
+   "form": "Hörspiel"
+  },
+  "aehnlich_wie": "B0CZ79F8PQ",
+  "audible_url": "https://www.audible.de/pd/B0HQPK3HG9",
+  "regal": "lieblingsautor",
+  "aufgenommen_am": "2026-11-30"
+ },
+ {
+  "id": "r-B0GMZ9122M",
+  "asin": "B0GMZ9122M",
+  "titel": "Muskismus",
+  "autor": "Quinn Slobodian, Ben Tarnoff",
+  "sprecher": "Gordon Piedesack",
+  "begruendung": "Slobodian und Tarnoff sezieren, wie aus dem Tesla-Chef eine politische Figur wurde – genauso analytisch wie Obamas Blick auf die eigene Präsidentschaft in „Ein verheißenes Land“, nur von außen statt von innen.",
+  "tags": {
+   "genres": [
+    "Sachbuch"
+   ],
+   "stimmung": [
+    "nachdenklich"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Gesellschaft",
+    "Wirtschaft"
+   ],
+   "anlass": [
+    "fürs Auto"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "3844542078",
+  "audible_url": "https://www.audible.de/pd/B0GMZ9122M",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-11-30"
+ },
+ {
+  "id": "r-B0HFN1D3Q7",
+  "asin": "B0HFN1D3Q7",
+  "titel": "Lebenszeit",
+  "autor": "Reinhold Messner, Diane Messner",
+  "sprecher": "Rike Schmid, Stéphane Daniel Bittoun",
+  "begruendung": "Der Extrembergsteiger blickt mit über 80 auf Risiko und Sterblichkeit zurück – dieselbe Offenheit über Grenzerfahrungen, die dich an Zlatans „Adrenalin“ gepackt hat, nur auf dem Gipfel statt im Stadion.",
+  "tags": {
+   "genres": [
+    "Biografie",
+    "Sachbuch"
+   ],
+   "stimmung": [
+    "nachdenklich"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Abenteuer",
+    "Sport"
+   ],
+   "anlass": [
+    "lange Reise"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B09VPYXHRC",
+  "audible_url": "https://www.audible.de/pd/B0HFN1D3Q7",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-11-30"
+ },
+ {
+  "id": "r-B0GVRZ53YB",
+  "asin": "B0GVRZ53YB",
+  "titel": "Tadej Pogačar",
+  "autor": "Andy McGrath",
+  "sprecher": "Andreas Lange",
+  "begruendung": "Die Biografie des dominantesten Radprofis der Gegenwart – wenn dich Klopps Aufstieg in „GLAUBE, LIEBE, KLOPP“ gepackt hat, ist Pogačars Siegesserie der nächste Sport-Stoff.",
+  "tags": {
+   "genres": [
+    "Biografie",
+    "Sport"
+   ],
+   "stimmung": [
+    "spannend"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Sport",
+    "Geschichte"
+   ],
+   "anlass": [
+    "lange Reise",
+    "fürs Auto"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B0H9XY6P51",
+  "audible_url": "https://www.audible.de/pd/B0GVRZ53YB",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-11-30"
  }
 ]
