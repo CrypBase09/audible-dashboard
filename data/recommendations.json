@@ -5776,5 +5776,124 @@
   "audible_url": "https://www.audible.de/pd/B0GVRZ53YB",
   "regal": "geschmacks-match",
   "aufgenommen_am": "2026-11-30"
+ },
+ {
+  "id": "r-B09VTNRBDY",
+  "asin": "B09VTNRBDY",
+  "titel": "Quatsch Comedy Club - der Podcast: Staffel 1",
+  "autor": "Quatsch Comedy Club",
+  "sprecher": "Helene Bockhorst, Christian Schulte-Loh",
+  "begruendung": "Mit „Sag niemals Nietzsche\" hast du schon mal ein Original-Podcast-Format gehört – hier plaudern Helene Bockhorst und Christian Schulte-Loh backstage im Quatsch Comedy Club über denselben Comedy-Kosmos, den du sonst als Lesung und Bühnenprogramm hörst.",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig",
+    "charmant"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Alltag"
+   ],
+   "anlass": [
+    "beim Bügeln",
+    "fürs Auto"
+   ],
+   "form": "Podcast"
+  },
+  "aehnlich_wie": "B08LRHS8P4",
+  "audible_url": "https://www.audible.de/pd/B09VTNRBDY",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-01"
+ },
+ {
+  "id": "r-B0BCQTJWF7",
+  "asin": "B0BCQTJWF7",
+  "titel": "Quatsch Comedy Club - der Podcast: Staffel 2",
+  "autor": "Quatsch Comedy Club",
+  "sprecher": "Helene Bockhorst, Christian Schulte-Loh",
+  "begruendung": "Direkte Fortsetzung von Staffel 1 – nochmal acht Stunden Backstage-Gequatsche mit neuen Gästen aus der Quatsch-Comedy-Club-Szene.",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig",
+    "charmant"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Alltag"
+   ],
+   "anlass": [
+    "beim Bügeln",
+    "fürs Auto"
+   ],
+   "form": "Podcast"
+  },
+  "aehnlich_wie": "B09VTNRBDY",
+  "audible_url": "https://www.audible.de/pd/B0BCQTJWF7",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-01"
+ },
+ {
+  "id": "r-B08FHYM9GD",
+  "asin": "B08FHYM9GD",
+  "titel": "Meine erste Million - der Capital-Podcast: Staffel 1",
+  "autor": "Capital, Ronja von Rönne",
+  "sprecher": "Ronja von Rönne",
+  "begruendung": "Ronja von Rönne lässt sich von Reichen erzählen, wie ihr erstes Vermögen entstand – dieselbe Mischung aus Erfolgsgeschichte und Persönlichkeit, die dich an Zlatans „Adrenalin\" gepackt hat, nur im Podcast-Interviewformat.",
+  "tags": {
+   "genres": [
+    "Wirtschaft"
+   ],
+   "stimmung": [
+    "klug",
+    "nachdenklich"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Wirtschaft"
+   ],
+   "anlass": [
+    "fürs Auto"
+   ],
+   "form": "Podcast"
+  },
+  "aehnlich_wie": "B09VPYXHRC",
+  "audible_url": "https://www.audible.de/pd/B08FHYM9GD",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-01"
+ },
+ {
+  "id": "r-B09VXQFZ33",
+  "asin": "B09VXQFZ33",
+  "titel": "brand eins - Das Gespräch: Staffel 3",
+  "autor": "brand eins",
+  "sprecher": "Jörg Thadeusz",
+  "begruendung": "Jörg Thadeusz führt 24 Stunden Gespräche mit Unternehmerinnen und Unternehmern über Erfolg und Scheitern – dieselbe Wirtschaftsneugier wie bei Obamas „Ein verheißenes Land\", diesmal als Original-Podcast.",
+  "tags": {
+   "genres": [
+    "Wirtschaft"
+   ],
+   "stimmung": [
+    "klug",
+    "nachdenklich"
+   ],
+   "laenge": "episch",
+   "themen": [
+    "Wirtschaft"
+   ],
+   "anlass": [
+    "fürs Auto",
+    "lange Reise"
+   ],
+   "form": "Podcast"
+  },
+  "aehnlich_wie": "3844542078",
+  "audible_url": "https://www.audible.de/pd/B09VXQFZ33",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-01"
  }
 ]
