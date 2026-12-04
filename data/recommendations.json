@@ -2112,98 +2112,6 @@
   "aufgenommen_am": "2026-11-05"
  },
  {
-  "id": "r-3960928505",
-  "asin": "3960928505",
-  "titel": "Losing My Virginity",
-  "autor": "Richard Branson",
-  "sprecher": "Michael J. Diekmann",
-  "begruendung": "Diekmann liest hier Richard Bransons Lebensgeschichte – dieselbe Stimme, die dir schon Elon Musks Aufstieg nahegebracht hat.",
-  "tags": {
-   "genres": [
-    "Biografie",
-    "Wirtschaft"
-   ],
-   "stimmung": [
-    "inspirierend",
-    "mutig"
-   ],
-   "laenge": "episch",
-   "themen": [
-    "Wirtschaft",
-    "Gesellschaft"
-   ],
-   "anlass": [
-    "lange Reise"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B017K8W5PM",
-  "audible_url": "https://www.audible.de/pd/3960928505",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-05"
- },
- {
-  "id": "r-B0BXFL1KCD",
-  "asin": "B0BXFL1KCD",
-  "titel": "Die Prinzipien des Wohlstands",
-  "autor": "Florian Homm, Moritz Hessel",
-  "sprecher": "Michael J. Diekmann",
-  "begruendung": "Hedgefonds-Legende Florian Homm über Investment-Strategien, gelesen von Diekmann – die nächste Lektion nach „Intelligent Investieren\".",
-  "tags": {
-   "genres": [
-    "Wirtschaft"
-   ],
-   "stimmung": [
-    "klug",
-    "inspirierend"
-   ],
-   "laenge": "episch",
-   "themen": [
-    "Wirtschaft",
-    "Gesellschaft"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B0BJW2RRBX",
-  "audible_url": "https://www.audible.de/pd/B0BXFL1KCD",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-05"
- },
- {
-  "id": "r-3960928254",
-  "asin": "3960928254",
-  "titel": "Warren Buffett - Der Jahrhundertkapitalist",
-  "autor": "Gisela Baur",
-  "sprecher": "Markus Böker",
-  "begruendung": "Gisela Baur kennt Buffett seit über 20 Jahren persönlich – noch eine Investoren-Biografie für alle, die „Intelligent Investieren\" schon durch haben.",
-  "tags": {
-   "genres": [
-    "Wirtschaft",
-    "Biografie"
-   ],
-   "stimmung": [
-    "inspirierend",
-    "klug"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Wirtschaft",
-    "Geschichte"
-   ],
-   "anlass": [
-    "lange Reise"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B0BJW2RRBX",
-  "audible_url": "https://www.audible.de/pd/3960928254",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-05"
- },
- {
   "id": "r-B0HGRLBYNG",
   "asin": "B0HGRLBYNG",
   "titel": "Das steinerne Himmelreich",
@@ -6047,5 +5955,215 @@
   "audible_url": "https://www.audible.de/pd/B004UWZC0M",
   "regal": "geschmacks-match",
   "aufgenommen_am": "2026-12-03"
+ },
+ {
+  "id": "r-B0DPR64WLP",
+  "asin": "B0DPR64WLP",
+  "titel": "Der Sohn des Greifen",
+  "autor": "George R.R. Martin",
+  "sprecher": "Stefan Kaminski",
+  "begruendung": "Nach „Die dunkle Königin\" geht deine neue Eis-und-Feuer-Fassung mit Band 9 weiter – Kaminskis Neuvertonung bringt dich den Drachen näher.",
+  "tags": {
+   "genres": [
+    "Fantasy"
+   ],
+   "stimmung": [
+    "spannend",
+    "düster"
+   ],
+   "laenge": "episch",
+   "themen": [
+    "Geschichte",
+    "Abenteuer"
+   ],
+   "anlass": [
+    "lange Reise"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B0DPR6QTGW",
+  "audible_url": "https://www.audible.de/pd/B0DPR64WLP",
+  "regal": "serien-fortsetzung",
+  "aufgenommen_am": "2026-12-04"
+ },
+ {
+  "id": "r-B0DPR5424M",
+  "asin": "B0DPR5424M",
+  "titel": "Ein Tanz mit Drachen",
+  "autor": "George R.R. Martin",
+  "sprecher": "Stefan Kaminski",
+  "begruendung": "Mit Band 10 schließt sich die Kaminski-Neuvertonung – der komplette Zyklus „Das Lied von Eis und Feuer\" ist jetzt vollständig in deinem Regal.",
+  "tags": {
+   "genres": [
+    "Fantasy"
+   ],
+   "stimmung": [
+    "spannend",
+    "düster"
+   ],
+   "laenge": "episch",
+   "themen": [
+    "Geschichte",
+    "Abenteuer"
+   ],
+   "anlass": [
+    "lange Reise"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B0DPR64WLP",
+  "audible_url": "https://www.audible.de/pd/B0DPR5424M",
+  "regal": "serien-fortsetzung",
+  "aufgenommen_am": "2026-12-04"
+ },
+ {
+  "id": "r-B07B7NDJL9",
+  "asin": "B07B7NDJL9",
+  "titel": "Ghostsitter: Die komplette 2. Staffel",
+  "autor": "Tommy Krappweis",
+  "sprecher": "Christoph Maria Herbst, Wigald Boning, Hugo Egon Balder, Detlef Tams, Kai Taschner, Felix Strüven",
+  "begruendung": "Tom und seine Geister-Crew sind zurück – nach Staffel 1 geht der Familien-Gruselspaß mit Staffel 2 weiter, wieder mit bekannten Comedy-Stimmen.",
+  "tags": {
+   "genres": [
+    "Hörspiel",
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig",
+    "gruselig-leicht",
+    "turbulent"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Abenteuer",
+    "Familie"
+   ],
+   "anlass": [
+    "mit den Kindern"
+   ],
+   "form": "Hörspiel"
+  },
+  "aehnlich_wie": "B076CG4RZJ",
+  "audible_url": "https://www.audible.de/pd/B07B7NDJL9",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-04"
+ },
+ {
+  "id": "r-B07L96YZPM",
+  "asin": "B07L96YZPM",
+  "titel": "Ghostsitter: Die komplette 3. Staffel",
+  "autor": "Tommy Krappweis",
+  "sprecher": "Kai Taschner, Felix Strüven, Hugo Egon Balder, Christoph Maria Herbst, Paulina Rümmelein, Detlef Tams",
+  "begruendung": "Staffel 3 der Ghostsitter-Reihe – diesmal mit Zombie-Party-Chaos, falls dir Staffel 1 und 2 schon gefallen haben.",
+  "tags": {
+   "genres": [
+    "Hörspiel",
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig",
+    "gruselig-leicht",
+    "turbulent"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Abenteuer",
+    "Familie"
+   ],
+   "anlass": [
+    "mit den Kindern"
+   ],
+   "form": "Hörspiel"
+  },
+  "aehnlich_wie": "B07B7NDJL9",
+  "audible_url": "https://www.audible.de/pd/B07L96YZPM",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-04"
+ },
+ {
+  "id": "r-3958626114",
+  "asin": "3958626114",
+  "titel": "Auf den Flügeln der Angst: Zons-Thriller 4",
+  "autor": "Catherine Shepherd",
+  "sprecher": "Wolfgang Berger",
+  "begruendung": "Dein Zons-Thriller-Einstieg mit Band 1-3 bekommt Nachschub: Band 4 führt die mittelalterliche Mordserie in Zons weiter.",
+  "tags": {
+   "genres": [
+    "Krimi",
+    "Thriller"
+   ],
+   "stimmung": [
+    "spannend",
+    "düster"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Krimi-Fälle"
+   ],
+   "anlass": [
+    "fürs Auto"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B0C4FY4YSW",
+  "audible_url": "https://www.audible.de/pd/3958626114",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-04"
+ },
+ {
+  "id": "r-B0F2N7JFPR",
+  "asin": "B0F2N7JFPR",
+  "titel": "Jünger geht immer",
+  "autor": "Ellen Berg",
+  "sprecher": "Tessa Mittelstaedt",
+  "begruendung": "Eine warmherzig-freche Beziehungskomödie übers Älterwerden und Neuanfänge – ähnlich alltagsnaher Humor wie bei Jaud oder Herrmann.",
+  "tags": {
+   "genres": [
+    "Belletristik"
+   ],
+   "stimmung": [
+    "witzig",
+    "warmherzig"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Beziehung",
+    "Alltag"
+   ],
+   "anlass": [],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": null,
+  "audible_url": "https://www.audible.de/pd/B0F2N7JFPR",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-04"
+ },
+ {
+  "id": "r-B0HHSFS3K2",
+  "asin": "B0HHSFS3K2",
+  "titel": "Glitzer geht immer. (K)ein Weihnachtsroman",
+  "autor": "Ellen Berg",
+  "sprecher": "Ulrike Kapfer",
+  "begruendung": "Die Fortsetzung von „Jünger geht immer\": Anne und Tom erleben ihr erstes gemeinsames Weihnachtsfest im Patchwork-Chaos – pünktlich zur Adventszeit.",
+  "tags": {
+   "genres": [
+    "Belletristik"
+   ],
+   "stimmung": [
+    "witzig",
+    "warmherzig"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Beziehung",
+    "Familie"
+   ],
+   "anlass": [],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B0F2N7JFPR",
+  "audible_url": "https://www.audible.de/pd/B0HHSFS3K2",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-04"
  }
 ]
