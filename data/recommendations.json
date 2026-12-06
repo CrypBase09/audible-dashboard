@@ -2200,65 +2200,6 @@
   "aufgenommen_am": "2026-11-06"
  },
  {
-  "id": "r-B0H9XY6P51",
-  "asin": "B0H9XY6P51",
-  "titel": "GLAUBE, LIEBE, KLOPP",
-  "autor": "Michael Horeni",
-  "sprecher": "Martin May",
-  "begruendung": "Jürgen Klopps Weg vom Mainzer Amateurkicker zum Bundestrainer, erzählt mit derselben Wucht wie Zlatans „Adrenalin“ – nur mit mehr Trainerbank als Stürmerreihe.",
-  "tags": {
-   "genres": [
-    "Biografie",
-    "Sport"
-   ],
-   "stimmung": [
-    "inspirierend",
-    "mutig"
-   ],
-   "laenge": "episch",
-   "themen": [
-    "Sport",
-    "Geschichte"
-   ],
-   "anlass": [
-    "lange Reise",
-    "fürs Auto"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B09VPYXHRC",
-  "audible_url": "https://www.audible.de/pd/B0H9XY6P51",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-07"
- },
- {
-  "id": "r-B0GF88R5SB",
-  "asin": "B0GF88R5SB",
-  "titel": "TILT! 2025 - Der etwas andere Jahresrückblick von und mit Urban Priol",
-  "autor": "Urban Priol",
-  "sprecher": "Urban Priol",
-  "begruendung": "Priols bissiger Solo-Jahresrückblick 2025 – dieselbe politische Schärfe, die dir schon bei „Die letzte Gardine“ gefallen hat, diesmal ganz allein auf der Bühne.",
-  "tags": {
-   "genres": [
-    "Comedy"
-   ],
-   "stimmung": [
-    "witzig"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Politik",
-    "Gesellschaft"
-   ],
-   "anlass": [],
-   "form": "Bühnenprogramm"
-  },
-  "aehnlich_wie": null,
-  "audible_url": "https://www.audible.de/pd/B0GF88R5SB",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-07"
- },
- {
   "id": "r-B08P27991P",
   "asin": "B08P27991P",
   "titel": "Und ich sach noch! (Live)",
@@ -2283,36 +2224,6 @@
   "aehnlich_wie": "3844539832",
   "audible_url": "https://www.audible.de/pd/B08P27991P",
   "regal": "lieblingsautor",
-  "aufgenommen_am": "2026-11-07"
- },
- {
-  "id": "r-B0HMWXFHDY",
-  "asin": "B0HMWXFHDY",
-  "titel": "Flüsterhaus und Schlangenhaar",
-  "autor": "Sabine Städing",
-  "sprecher": "Nana Spier",
-  "begruendung": "Band 14 der Petronella-Apfelmus-Reihe – eine Reise nach England voller neuer Hexenfreunde, perfekt für einen gemeinsamen Hör-Samstag mit den Kindern.",
-  "tags": {
-   "genres": [
-    "Kinder"
-   ],
-   "stimmung": [
-    "witzig",
-    "herzerwärmend"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Abenteuer",
-    "Reisen"
-   ],
-   "anlass": [
-    "mit den Kindern"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": null,
-  "audible_url": "https://www.audible.de/pd/B0HMWXFHDY",
-  "regal": "geschmacks-match",
   "aufgenommen_am": "2026-11-07"
  },
  {
@@ -6312,5 +6223,124 @@
   "audible_url": "https://www.audible.de/pd/Die-Olchis-Willkommen-in-Schmuddelfing-Das-Hoerspiel-zum-Film-Hoerbuch/B093LN9STL",
   "regal": "geschmacks-match",
   "aufgenommen_am": "2026-12-05"
+ },
+ {
+  "id": "r-B004V220A6",
+  "asin": "B004V220A6",
+  "titel": "Passt bloß auf ihr alten Heinis",
+  "autor": "Jürgen von Manger",
+  "sprecher": "Jürgen von Manger",
+  "begruendung": "Noch eine Portion Tegtmeier, falls dir „Mensch bleiben!“ gefallen hat – dieselbe ruhige Ruhrpott-Altherren-Weisheit zum Tagesausklang.",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig",
+    "entspannend"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Ruhrpott",
+    "Alltag"
+   ],
+   "anlass": [
+    "zum Einschlafen"
+   ],
+   "form": "Bühnenprogramm"
+  },
+  "aehnlich_wie": "B004UX32LC",
+  "audible_url": "https://www.audible.de/pd/B004V220A6",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-06"
+ },
+ {
+  "id": "r-B004V1AFXQ",
+  "asin": "B004V1AFXQ",
+  "titel": "Attacke auf Geistesmensch",
+  "autor": "Gerhard Polt",
+  "sprecher": "Gerhard Polt",
+  "begruendung": "Der dritte Polt in Folge, weil die ersten beiden so gut ankamen – diesmal nimmt er sich selbsternannte Geistesmenschen vor, mit derselben bajuwarischen Gelassenheit.",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig",
+    "entspannend"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Alltag",
+    "Gesellschaft"
+   ],
+   "anlass": [
+    "zum Einschlafen"
+   ],
+   "form": "Bühnenprogramm"
+  },
+  "aehnlich_wie": "B004V12JYE",
+  "audible_url": "https://www.audible.de/pd/B004V1AFXQ",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-06"
+ },
+ {
+  "id": "r-B004V2K2H4",
+  "asin": "B004V2K2H4",
+  "titel": "Sarens, Frau Walterscheidt...",
+  "autor": "Konrad Beikircher",
+  "sprecher": "Konrad Beikircher",
+  "begruendung": "Noch eine Kölsche Dialogszene von Beikircher, direkt im Anschluss an „Nee Nee Nee“ – derselbe gelassene rheinische Witz.",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig",
+    "entspannend"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Alltag",
+    "Beziehung"
+   ],
+   "anlass": [
+    "zum Einschlafen"
+   ],
+   "form": "Bühnenprogramm"
+  },
+  "aehnlich_wie": "B004V389YQ",
+  "audible_url": "https://www.audible.de/pd/B004V2K2H4",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-06"
+ },
+ {
+  "id": "r-3844925643",
+  "asin": "3844925643",
+  "titel": "Wovon ich rede, wenn ich vom Laufen rede",
+  "autor": "Haruki Murakami",
+  "sprecher": "Frank Arnold",
+  "begruendung": "Murakamis ruhige Reflexion übers Laufen und Schreiben – fünf Stunden gleichmäßiger Erzählrhythmus, perfekt zum Abschalten vor dem Einschlafen.",
+  "tags": {
+   "genres": [
+    "Belletristik"
+   ],
+   "stimmung": [
+    "entspannend"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Sport",
+    "Alltag"
+   ],
+   "anlass": [
+    "zum Einschlafen"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": null,
+  "audible_url": "https://www.audible.de/pd/3844925643",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-06"
  }
 ]
