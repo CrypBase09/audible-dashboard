@@ -2255,390 +2255,6 @@
   "aufgenommen_am": "2026-11-07"
  },
  {
-  "id": "r-B01C47LUIW",
-  "asin": "B01C47LUIW",
-  "titel": "Großer Bahnhof",
-  "autor": "Horst Evers",
-  "sprecher": "Horst Evers",
-  "begruendung": "Evers' kürzestes Programm, keine 80 Minuten: Er fragt sich, warum alle so gestresst zum Bahnhof rennen, und landet bei den großen Fragen des Lebens. Derselbe ruhige, selbstironische Ton wie bei „Zu faul zum Nichtstun“ – nur schnell zu Ende, falls du vorher wegdöst.",
-  "tags": {
-   "genres": [
-    "Comedy",
-    "Belletristik"
-   ],
-   "stimmung": [
-    "witzig",
-    "entspannend"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Alltag",
-    "Gesellschaft"
-   ],
-   "anlass": [
-    "zum Einschlafen"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B0D7VV4DQ5",
-  "audible_url": "https://www.audible.de/pd/B01C47LUIW",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-08"
- },
- {
-  "id": "r-3732416607",
-  "asin": "3732416607",
-  "titel": "Es hätte alles so schön sein können",
-  "autor": "Horst Evers",
-  "sprecher": "Horst Evers",
-  "begruendung": "Evers' bislang persönlichstes Programm, gut sieben Stunden in kleinen Geschichten erzählt – dieselbe trockene Gelassenheit wie beim „kategorischen Imperativ“, nur mit mehr Wehmut. Lässt sich gut häppchenweise vor dem Einschlafen hören.",
-  "tags": {
-   "genres": [
-    "Comedy",
-    "Belletristik"
-   ],
-   "stimmung": [
-    "witzig",
-    "entspannend"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Alltag",
-    "Beziehung"
-   ],
-   "anlass": [
-    "beim Bügeln",
-    "zum Einschlafen"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B01N4K24ZB",
-  "audible_url": "https://www.audible.de/pd/3732416607",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-08"
- },
- {
-  "id": "r-B019QOFJLK",
-  "asin": "B019QOFJLK",
-  "titel": "Alles außer irdisch",
-  "autor": "Horst Evers",
-  "sprecher": "Horst Evers",
-  "begruendung": "Ein fiktiver Eröffnungstag für den BER, erzählt in Evers' gewohnt schrägem Alltagston – wenn dir seine Beobachtungen in „Zu faul zum Nichtstun“ gefallen haben, ist das der nächste Fall für ihn.",
-  "tags": {
-   "genres": [
-    "Comedy"
-   ],
-   "stimmung": [
-    "witzig"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Alltag",
-    "Gesellschaft"
-   ],
-   "anlass": [],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B0D7VV4DQ5",
-  "audible_url": "https://www.audible.de/pd/B019QOFJLK",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-08"
- },
- {
-  "id": "r-B07RCDYPRJ",
-  "asin": "B07RCDYPRJ",
-  "titel": "Wie groß ist das Universum?",
-  "autor": "Harald Lesch",
-  "sprecher": "Harald Lesch",
-  "begruendung": "Nur 13 Minuten Lesch in Bestform – eine einzelne Alpha-Centauri-Folge über die Größe des Alls, in derselben ruhigen Stimme wie dein „Was hat das Universum mit mir zu tun?“. Kürzer geht als Gute-Nacht-Wissen kaum.",
-  "tags": {
-   "genres": [
-    "Sachbuch"
-   ],
-   "stimmung": [
-    "entspannend"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Wissenschaft"
-   ],
-   "anlass": [
-    "zum Einschlafen"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "3955671631",
-  "audible_url": "https://www.audible.de/pd/B07RCDYPRJ",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-08"
- },
- {
-  "id": "r-B004UVGO9Q",
-  "asin": "B004UVGO9Q",
-  "titel": "Naturphilosophie",
-  "autor": "Harald Lesch",
-  "sprecher": "Harald Lesch",
-  "begruendung": "Eine knappe Stunde Uni-Vorlesung von Lesch über das Verhältnis von Naturwissenschaft und Philosophie – dieselbe erklärende Ruhe wie in „Was hat das Universum mit mir zu tun?“, nur näher an der Vorlesung als am Sachbuch.",
-  "tags": {
-   "genres": [
-    "Sachbuch"
-   ],
-   "stimmung": [
-    "entspannend"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Wissenschaft"
-   ],
-   "anlass": [
-    "zum Einschlafen"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "3955671631",
-  "audible_url": "https://www.audible.de/pd/B004UVGO9Q",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-08"
- },
- {
-  "id": "r-B009AQSTRQ",
-  "asin": "B009AQSTRQ",
-  "titel": "Er ist wieder da",
-  "autor": "Timur Vermes",
-  "sprecher": "Christoph Maria Herbst",
-  "begruendung": "Vermes' bitterböse Gesellschaftssatire, gelesen von Christoph Maria Herbst, den du aus „Vollidiot“ und „Tod unter Gurken 3“ kennst – genauso schwarz-komisch wie Klings QualityLand.",
-  "tags": {
-   "genres": [
-    "Belletristik"
-   ],
-   "stimmung": [
-    "witzig",
-    "düster"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Politik",
-    "Gesellschaft"
-   ],
-   "anlass": [],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "384492602X",
-  "audible_url": "https://www.audible.de/pd/B009AQSTRQ",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-09"
- },
- {
-  "id": "r-B0G3RDPW9Y",
-  "asin": "B0G3RDPW9Y",
-  "titel": "Mord ist die beste Beseitigung",
-  "autor": "Volker Klüpfel",
-  "sprecher": "Shenja Lacher",
-  "begruendung": "Der Kluftinger-Erfinder startet eine neue Krimi-Reihe – genauso lakonisch-witzig wie „Tod unter Gurken“, nur mit Svetlana und Tommi statt Alfons Friedrichsberg.",
-  "tags": {
-   "genres": [
-    "Krimi"
-   ],
-   "stimmung": [
-    "witzig",
-    "spannend"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Krimi-Fälle",
-    "Alltag"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B06XCFQJ2B",
-  "audible_url": "https://www.audible.de/pd/B0G3RDPW9Y",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-09"
- },
- {
-  "id": "r-B0CV171TQ8",
-  "asin": "B0CV171TQ8",
-  "titel": "König von Albanien",
-  "autor": "Andreas Izquierdo",
-  "sprecher": "Uve Teschner",
-  "begruendung": "Ein Roadtrip-Abenteuer quer durch den Balkan, komisch und warmherzig erzählt – derselbe schräge Humor, den du bei Jonassons „Mörder Anders“ schon gemocht hast.",
-  "tags": {
-   "genres": [
-    "Belletristik"
-   ],
-   "stimmung": [
-    "witzig",
-    "spannend"
-   ],
-   "laenge": "episch",
-   "themen": [
-    "Abenteuer",
-    "Reisen"
-   ],
-   "anlass": [
-    "lange Reise"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": null,
-  "audible_url": "https://www.audible.de/pd/B0CV171TQ8",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-09"
- },
- {
-  "id": "r-B004V0SNBS",
-  "asin": "B004V0SNBS",
-  "titel": "Neue Vahr Süd",
-  "autor": "Sven Regener",
-  "sprecher": "Sven Regener",
-  "begruendung": "Die Vorgeschichte zu „Herr Lehmann“ – Regener liest selbst, trocken und präzise, genau der Alltagshumor, den du bei André Herrmann schon magst.",
-  "tags": {
-   "genres": [
-    "Belletristik"
-   ],
-   "stimmung": [
-    "witzig",
-    "entspannend"
-   ],
-   "laenge": "episch",
-   "themen": [
-    "Alltag",
-    "Gesellschaft"
-   ],
-   "anlass": [
-    "beim Bügeln"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B0CVQSHGCJ",
-  "audible_url": "https://www.audible.de/pd/B004V0SNBS",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-09"
- },
- {
-  "id": "r-B09SVFXXJ7",
-  "asin": "B09SVFXXJ7",
-  "titel": "Schreib oder stirb",
-  "autor": "Sebastian Fitzek, Micky Beisenherz",
-  "sprecher": "Simon Jäger",
-  "begruendung": "Fitzek macht sich hier selbst zur Zielscheibe – ein Thriller, der mit dem Verlagsbetrieb und seinen eigenen Klischees spielt. Simon Jäger liest, so eindringlich wie in „Passagier 23“.",
-  "tags": {
-   "genres": [
-    "Krimi",
-    "Comedy"
-   ],
-   "stimmung": [
-    "witzig",
-    "spannend"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Krimi-Fälle",
-    "Alltag"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B00IHVY9PG",
-  "audible_url": "https://www.audible.de/pd/B09SVFXXJ7",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-09"
- },
- {
-  "id": "r-B004H0RXWM",
-  "asin": "B004H0RXWM",
-  "titel": "Krise unterm Christbaum",
-  "autor": "Johanna Steiner",
-  "sprecher": "div.",
-  "begruendung": "Von der Co-Autorin deines „Passagier 23“-Hörspiels – diesmal ein chaotisches Weihnachtsfest statt Entführung, kurz und mit vollem Ensemble.",
-  "tags": {
-   "genres": [
-    "Hörspiel",
-    "Comedy"
-   ],
-   "stimmung": [
-    "witzig"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Familie",
-    "Alltag"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Hörspiel"
-  },
-  "aehnlich_wie": "B07H2GLY5B",
-  "audible_url": "https://www.audible.de/pd/B004H0RXWM",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-09"
- },
- {
-  "id": "r-B0F4DQST87",
-  "asin": "B0F4DQST87",
-  "titel": "Dicke Eier in Unterfilzbach",
-  "autor": "Eva Adam",
-  "sprecher": "Günter Schossböck",
-  "begruendung": "Der nächste Fall aus dem bayerischen Dorfkrimi-Universum, das dir mit „Nix Amore in Unterfilzbach“ schon gefallen hat – gleicher Schwarzhumor, neuer Fall.",
-  "tags": {
-   "genres": [
-    "Krimi"
-   ],
-   "stimmung": [
-    "witzig"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Krimi-Fälle",
-    "Alltag"
-   ],
-   "anlass": [
-    "lange Reise"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B0HLCH41FQ",
-  "audible_url": "https://www.audible.de/pd/B0F4DQST87",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-09"
- },
- {
-  "id": "r-B0HPBKRKDP",
-  "asin": "B0HPBKRKDP",
-  "titel": "Helmut Schmidt",
-  "autor": "Thomas Karlauf",
-  "sprecher": "Patrick Twinem",
-  "begruendung": "Eine umfassende Biografie des Altkanzlers – genauso vielschichtig erzählt wie Obamas „Ein verheißenes Land“, nur über den deutschen Staatsmann.",
-  "tags": {
-   "genres": [
-    "Biografie"
-   ],
-   "stimmung": [
-    "nachdenklich",
-    "spannend"
-   ],
-   "laenge": "episch",
-   "themen": [
-    "Politik",
-    "Geschichte"
-   ],
-   "anlass": [
-    "lange Reise"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "3844542078",
-  "audible_url": "https://www.audible.de/pd/B0HPBKRKDP",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-09"
- },
- {
   "id": "r-B0GPY9Y343",
   "asin": "B0GPY9Y343",
   "titel": "REM",
@@ -6342,5 +5958,154 @@
   "audible_url": "https://www.audible.de/pd/3844925643",
   "regal": "geschmacks-match",
   "aufgenommen_am": "2026-12-06"
+ },
+ {
+  "id": "r-B0F3JGZR22",
+  "asin": "B0F3JGZR22",
+  "titel": "Der Pinguin, der fliegen lernte",
+  "autor": "Eckart von Hirschhausen",
+  "sprecher": "Eckart von Hirschhausen",
+  "begruendung": "Nach „Kommt ein Komiker zum Arzt\" wieder Hirschhausen, dieses Mal solo mit seiner bekannten Pinguin-Parabel: sanft erzählt, warum man sein eigenes Element finden muss, statt sich zu verbiegen.",
+  "tags": {
+   "genres": [
+    "Sachbuch"
+   ],
+   "stimmung": [
+    "herzerwärmend",
+    "nachdenklich"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Wissenschaft",
+    "Alltag"
+   ],
+   "anlass": [
+    "zum Einschlafen"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B00IFBJVCO",
+  "audible_url": "https://www.audible.de/pd/B0F3JGZR22",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-08"
+ },
+ {
+  "id": "r-B006I2DOFC",
+  "asin": "B006I2DOFC",
+  "titel": "Denken Sie selbst!",
+  "autor": "Vince Ebert",
+  "sprecher": "Vince Ebert",
+  "begruendung": "Physik-Kabarett in der Tradition von „Nuhr die Wahrheit\": Vince Ebert seziert Denkfehler und Alltagsglauben mit derselben trockenen Schärfe, nur mit mehr Formeln im Hinterkopf.",
+  "tags": {
+   "genres": [
+    "Comedy",
+    "Sachbuch"
+   ],
+   "stimmung": [
+    "witzig",
+    "klug"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Wissenschaft",
+    "Gesellschaft"
+   ],
+   "anlass": [],
+   "form": "Bühnenprogramm"
+  },
+  "aehnlich_wie": "B00OY20PD2",
+  "audible_url": "https://www.audible.de/pd/B006I2DOFC",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-08"
+ },
+ {
+  "id": "r-B07RDVXGJS",
+  "asin": "B07RDVXGJS",
+  "titel": "Kann man zu den Sternen reisen?",
+  "autor": "Harald Lesch",
+  "sprecher": "Harald Lesch",
+  "begruendung": "Eine einzelne Alpha-Centauri-Folge, keine 20 Minuten: Lesch in derselben ruhigen Erklärstimme wie in „Was hat das Universum mit mir zu tun?\", dieses Mal zur Frage, ob Sternreisen überhaupt möglich sind.",
+  "tags": {
+   "genres": [
+    "Sachbuch"
+   ],
+   "stimmung": [
+    "entspannend",
+    "sachlich"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Wissenschaft"
+   ],
+   "anlass": [
+    "zum Einschlafen"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "3955671631",
+  "audible_url": "https://www.audible.de/pd/B07RDVXGJS",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-08"
+ },
+ {
+  "id": "r-3732418871",
+  "asin": "3732418871",
+  "titel": "Die kleinste gemeinsame Wirklichkeit",
+  "autor": "Mai Thi Nguyen-Kim",
+  "sprecher": "Mai Thi Nguyen-Kim",
+  "begruendung": "Dieselbe Sachbuch-Ecke wie Lesch, nur mit jüngerer, pointierterer Stimme: Nguyen-Kim erklärt über zehn Stunden, warum wir uns auf Fakten nicht mehr einigen können – gut geeignet für eine lange Fahrt.",
+  "tags": {
+   "genres": [
+    "Sachbuch"
+   ],
+   "stimmung": [
+    "klug",
+    "nachdenklich"
+   ],
+   "laenge": "episch",
+   "themen": [
+    "Wissenschaft",
+    "Gesellschaft"
+   ],
+   "anlass": [
+    "lange Reise"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "3955671631",
+  "audible_url": "https://www.audible.de/pd/3732418871",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-08"
+ },
+ {
+  "id": "r-B01MCYIKXH",
+  "asin": "B01MCYIKXH",
+  "titel": "Alexander von Humboldt und die Erfindung der Natur",
+  "autor": "Andrea Wulf",
+  "sprecher": "Christian Baumann",
+  "begruendung": "Nach den Biografien von Musk und Jobs ein Universalgenie aus einer anderen Epoche: Humboldt erkannte schon um 1800 den Zusammenhang von Mensch und Natur – eine Geschichtsstunde, die sich wie eine Gründerstory liest.",
+  "tags": {
+   "genres": [
+    "Biografie",
+    "Sachbuch"
+   ],
+   "stimmung": [
+    "nachdenklich",
+    "inspirierend"
+   ],
+   "laenge": "episch",
+   "themen": [
+    "Wissenschaft",
+    "Geschichte"
+   ],
+   "anlass": [
+    "lange Reise"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B017K8W5PM",
+  "audible_url": "https://www.audible.de/pd/B01MCYIKXH",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-08"
  }
 ]
