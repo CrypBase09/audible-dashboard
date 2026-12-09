@@ -6111,33 +6111,6 @@
   "aufgenommen_am": "2026-12-08"
  },
  {
-  "id": "r-B0B94J5J1S",
-  "asin": "B0B94J5J1S",
-  "titel": "Die Träume anderer Leute",
-  "autor": "Judith Holofernes",
-  "sprecher": "Nora Tschirner",
-  "begruendung": "Dieselbe Stimme wie bei „Der König der Tiere\": Nora Tschirner liest hier Judith Holofernes’ sehr persönlichen Abschied vom Musikbusiness, ehrlich und ganz ohne Pointe.",
-  "tags": {
-   "genres": [
-    "Biografie"
-   ],
-   "stimmung": [
-    "persönlich",
-    "nachdenklich"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Gesellschaft"
-   ],
-   "anlass": [],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B01N5D6SXV",
-  "audible_url": "https://www.audible.de/pd/B0B94J5J1S",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-12-09"
- },
- {
   "id": "r-B07HHZQ7YS",
   "asin": "B07HHZQ7YS",
   "titel": "Profipfuscher",
@@ -6194,65 +6167,6 @@
   },
   "aehnlich_wie": "B06XCFQJ2B",
   "audible_url": "https://www.audible.de/pd/B09NPTPMBN",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-12-09"
- },
- {
-  "id": "r-3960928505",
-  "asin": "3960928505",
-  "titel": "Losing My Virginity: Die Autobiografie",
-  "autor": "Richard Branson",
-  "sprecher": "Michael J. Diekmann",
-  "begruendung": "Dieselbe Stimme wie bei deiner Elon-Musk-Biografie: Michael J. Diekmann liest, wie Richard Branson aus dem Nichts das Virgin-Empire aufbaute.",
-  "tags": {
-   "genres": [
-    "Biografie",
-    "Wirtschaft"
-   ],
-   "stimmung": [
-    "inspirierend",
-    "mutig"
-   ],
-   "laenge": "episch",
-   "themen": [
-    "Wirtschaft"
-   ],
-   "anlass": [
-    "lange Reise"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B017K8W5PM",
-  "audible_url": "https://www.audible.de/pd/3960928505",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-12-09"
- },
- {
-  "id": "r-B07SD557D9",
-  "asin": "B07SD557D9",
-  "titel": "What Does This Button Do?",
-  "autor": "Bruce Dickinson",
-  "sprecher": "Michael J. Diekmann",
-  "begruendung": "Noch ein Diekmann-gelesenes Macher-Leben, dieses Mal kein Unternehmer: Iron-Maiden-Sänger Bruce Dickinson erzählt, wie er nebenbei auch noch Linienpilot und Fechter wurde.",
-  "tags": {
-   "genres": [
-    "Biografie"
-   ],
-   "stimmung": [
-    "mutig",
-    "selbstironisch"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Abenteuer"
-   ],
-   "anlass": [
-    "lange Reise"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B017K8W5PM",
-  "audible_url": "https://www.audible.de/pd/B07SD557D9",
   "regal": "geschmacks-match",
   "aufgenommen_am": "2026-12-09"
  },
