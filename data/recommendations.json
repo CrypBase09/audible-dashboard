@@ -6197,5 +6197,175 @@
   "audible_url": "https://www.audible.de/pd/B0HGFB3RNF",
   "regal": "lieblingsautor",
   "aufgenommen_am": "2026-12-09"
+ },
+ {
+  "id": "r-B0HSNP5JRR",
+  "asin": "B0HSNP5JRR",
+  "titel": "13. Tot auf dem Weihnachtsmarkt",
+  "autor": "Robin Fuchs",
+  "sprecher": "Mirja Boes",
+  "begruendung": "Ein Mord auf dem Weihnachtsmarkt in Niederteerbach – genauso schwarzhumorig-verspielt wie dein „Tod unter Gurken“, nur mit Mirja Boes als einziger Stimme für die ganze Dorfrunde.",
+  "tags": {
+   "genres": [
+    "Krimi",
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig",
+    "spannend"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Krimi-Fälle",
+    "Alltag"
+   ],
+   "anlass": [
+    "fürs Auto"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B06XCFQJ2B",
+  "audible_url": "https://www.audible.de/pd/B0HSNP5JRR",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-10"
+ },
+ {
+  "id": "r-B0HM3RFCTH",
+  "asin": "B0HM3RFCTH",
+  "titel": "Mut zur Lücke",
+  "autor": "Matze Knop",
+  "sprecher": "Matze Knop",
+  "begruendung": "Knop nimmt sich mit seinen Parodien von Ronaldo bis Klopp selbst nicht ernst – dieselbe alberne Bühnenlust wie bei Paul Panzers Programmen, nur mit Promi-Imitationen statt Familienchaos.",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Gesellschaft",
+    "Alltag"
+   ],
+   "anlass": [],
+   "form": "Bühnenprogramm"
+  },
+  "aehnlich_wie": "B0B1ZT4BW9",
+  "audible_url": "https://www.audible.de/pd/B0HM3RFCTH",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-10"
+ },
+ {
+  "id": "r-B0HQ58NWZV",
+  "asin": "B0HQ58NWZV",
+  "titel": "Wenn nicht wann dann jetzt",
+  "autor": "Rolf Miller",
+  "sprecher": "Rolf Miller",
+  "begruendung": "Miller erklärt die Welt im breitesten Odenwald-Dialekt und bleibt dabei stur wie ein Sack Zement – dieselbe trockene Alltagsbetrachtung, die du von Kai Magnus Stings Ruhrpott-Programmen kennst, nur eine Dialekt-Region weiter südlich.",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Alltag"
+   ],
+   "anlass": [
+    "beim Bügeln"
+   ],
+   "form": "Bühnenprogramm"
+  },
+  "aehnlich_wie": "3844539832",
+  "audible_url": "https://www.audible.de/pd/B0HQ58NWZV",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-10"
+ },
+ {
+  "id": "r-B0DVTH2QNT",
+  "asin": "B0DVTH2QNT",
+  "titel": "Back To Life",
+  "autor": "Michael Mittermeier",
+  "sprecher": "Michael Mittermeier",
+  "begruendung": "Mittermeier durchwühlt die Fußgängerzonen des Lebens nach menschlichem Schrott – genauso beobachtungsscharf wie Dieter Nuhrs Touren, nur lauter und mit mehr Anglizismen.",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Alltag",
+    "Gesellschaft"
+   ],
+   "anlass": [],
+   "form": "Bühnenprogramm"
+  },
+  "aehnlich_wie": "B0CMQWBR43",
+  "audible_url": "https://www.audible.de/pd/B0DVTH2QNT",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-10"
+ },
+ {
+  "id": "r-B08FF1K6R5",
+  "asin": "B08FF1K6R5",
+  "titel": "Die Live-Kronjuwelen",
+  "autor": "Atze Schröder",
+  "sprecher": "Atze Schröder",
+  "begruendung": "Best-of aus Schröders Bühnenprogrammen – groß, laut, selbstironisch, in der gleichen Schublade wie Mario Barths Mann-Frau-Nummern, nur mit Schröders eigenwilligem Figurenspiel.",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Alltag"
+   ],
+   "anlass": [],
+   "form": "Bühnenprogramm"
+  },
+  "aehnlich_wie": "3803285437",
+  "audible_url": "https://www.audible.de/pd/B08FF1K6R5",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-10"
+ },
+ {
+  "id": "r-B0HJQW7DT8",
+  "asin": "B0HJQW7DT8",
+  "titel": "Mrs Potts' Mordclub unter Verdacht",
+  "autor": "Robert Thorogood",
+  "sprecher": "Christine Prayon",
+  "begruendung": "Der zweite Fall für die 77-jährige Amateur-Detektivin Judith Potts – direkte Fortsetzung zu „und der tote Nachbar“, wieder mit Christine Prayon als Stimme.",
+  "tags": {
+   "genres": [
+    "Krimi",
+    "Comedy"
+   ],
+   "stimmung": [
+    "charmant",
+    "witzig"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Krimi-Fälle",
+    "Gesellschaft"
+   ],
+   "anlass": [
+    "fürs Auto"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B09NPTPMBN",
+  "audible_url": "https://www.audible.de/pd/B0HJQW7DT8",
+  "regal": "serien-fortsetzung",
+  "aufgenommen_am": "2026-12-10"
  }
 ]
