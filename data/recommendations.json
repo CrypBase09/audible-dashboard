@@ -6367,5 +6367,151 @@
   "audible_url": "https://www.audible.de/pd/B0HJQW7DT8",
   "regal": "serien-fortsetzung",
   "aufgenommen_am": "2026-12-10"
+ },
+ {
+  "id": "r-B00CP21DPW",
+  "asin": "B00CP21DPW",
+  "titel": "Der Krankentröster",
+  "autor": "Jürgen von der Lippe, Gaby Sonnenberg",
+  "sprecher": "Jürgen von der Lippe, Gaby Sonnenberg",
+  "begruendung": "Ein echter E-Mail-Wechsel zwischen Jürgen von der Lippe und seiner früheren Kollegin Gaby Sonnenberg während ihrer Chemotherapie – anrührend und komisch zugleich, eine andere Seite von ihm als die Bühnenprogramme.",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "anrührend",
+    "witzig"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Alltag",
+    "Beziehung"
+   ],
+   "anlass": [],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B00S8FUOI2",
+  "audible_url": "https://www.audible.de/pd/B00CP21DPW",
+  "regal": "lieblingsautor",
+  "aufgenommen_am": "2026-12-11"
+ },
+ {
+  "id": "r-B01FUMJRCO",
+  "asin": "B01FUMJRCO",
+  "titel": "Nuhr ein Traum",
+  "autor": "Dieter Nuhr",
+  "sprecher": "Dieter Nuhr",
+  "begruendung": "Noch ein Soloprogramm von Dieter Nuhr für die Sammlung – genauso scharfzüngig wie „Nuhr die Wahrheit“, nur mit neuen Zielen.",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "scharfzüngig",
+    "witzig"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Gesellschaft",
+    "Politik"
+   ],
+   "anlass": [
+    "fürs Auto"
+   ],
+   "form": "Bühnenprogramm"
+  },
+  "aehnlich_wie": "B00OY20PD2",
+  "audible_url": "https://www.audible.de/pd/B01FUMJRCO",
+  "regal": "lieblingsautor",
+  "aufgenommen_am": "2026-12-11"
+ },
+ {
+  "id": "r-B009DFFD4G",
+  "asin": "B009DFFD4G",
+  "titel": "Ich höre dir zu, Schatz",
+  "autor": "Stefan Schwarz",
+  "sprecher": "Stefan Schwarz",
+  "begruendung": "Noch ein Beziehungs-Alltag-Programm von Stefan Schwarz, in derselben Familienhumor-Tonlage wie „Lass uns lieber morgen!“.",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Beziehung",
+    "Alltag"
+   ],
+   "anlass": [
+    "beim Bügeln"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B076JGT9QV",
+  "audible_url": "https://www.audible.de/pd/B009DFFD4G",
+  "regal": "lieblingsautor",
+  "aufgenommen_am": "2026-12-11"
+ },
+ {
+  "id": "r-3844923411",
+  "asin": "3844923411",
+  "titel": "Das NEINhorn",
+  "autor": "Marc-Uwe Kling",
+  "sprecher": "Marc-Uwe Kling",
+  "begruendung": "Der Band, mit dem alles anfing – „und die SchLANGEWEILE“ und „und der Geburtstag“ liegen schon im Pool, da durfte das Original nicht fehlen.",
+  "tags": {
+   "genres": [
+    "Kinder",
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Familie"
+   ],
+   "anlass": [
+    "mit den Kindern"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B0CW9WXKDF",
+  "audible_url": "https://www.audible.de/pd/3844923411",
+  "regal": "serien-fortsetzung",
+  "aufgenommen_am": "2026-12-11"
+ },
+ {
+  "id": "r-B0B152C94L",
+  "asin": "B0B152C94L",
+  "titel": "Die blauen Nashörner",
+  "autor": "Kai Magnus Sting",
+  "sprecher": "Henning Venske, Hans Korte, Jochen Busse, Kai Magnus Sting, Bastian Pastewka u. a.",
+  "begruendung": "Noch ein Fall für Alfons Friedrichsberg & Co. – dieselbe Krimi-Komik-Truppe wie in „Tod unter Gurken“, diesmal mit blauen Nashörnern als Spur.",
+  "tags": {
+   "genres": [
+    "Krimi",
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig",
+    "spannend"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Krimi-Fälle"
+   ],
+   "anlass": [
+    "fürs Auto"
+   ],
+   "form": "Hörspiel"
+  },
+  "aehnlich_wie": "B06XCFQJ2B",
+  "audible_url": "https://www.audible.de/pd/B0B152C94L",
+  "regal": "serien-fortsetzung",
+  "aufgenommen_am": "2026-12-11"
  }
 ]
