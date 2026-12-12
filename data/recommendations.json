@@ -2403,158 +2403,6 @@
   "aufgenommen_am": "2026-11-12"
  },
  {
-  "id": "r-B0HJQWYWBV",
-  "asin": "B0HJQWYWBV",
-  "titel": "Afrika",
-  "autor": "Daniel Kehlmann",
-  "sprecher": "Ulrich Noethen",
-  "begruendung": "Kehlmanns bitterböse Kolonial-Satire über die Berliner Afrika-Konferenz 1884 – genauso klug-sarkastisch wie deine „QualityLand\"-Welt, nur mit historischem Blick auf Macht und Gier.",
-  "tags": {
-   "genres": [
-    "Satire",
-    "Belletristik"
-   ],
-   "stimmung": [
-    "klug",
-    "bissig"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Geschichte",
-    "Politik"
-   ],
-   "anlass": [
-    "lange Reise"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B075F1VM93",
-  "audible_url": "https://www.audible.de/pd/B0HJQWYWBV",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-13"
- },
- {
-  "id": "r-383714710X",
-  "asin": "383714710X",
-  "titel": "Achtsam morden",
-  "autor": "Karsten Dusse",
-  "sprecher": "Matthias Matschke",
-  "begruendung": "Ein Anwalt löst sein Mafia-Problem mit Achtsamkeitstechniken – mörderisch komisch wie „Tod unter Gurken\", nur mit Yogamatte statt Gurkenglas.",
-  "tags": {
-   "genres": [
-    "Krimi",
-    "Satire"
-   ],
-   "stimmung": [
-    "schräg",
-    "witzig"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Krimi-Fälle",
-    "Alltag"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B06XCFQJ2B",
-  "audible_url": "https://www.audible.de/pd/383714710X",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-13"
- },
- {
-  "id": "r-B075F2NCQP",
-  "asin": "B075F2NCQP",
-  "titel": "QualityLand (Dunkle Edition)",
-  "autor": "Marc-Uwe Kling",
-  "sprecher": "Marc-Uwe Kling",
-  "begruendung": "Dieselbe Dystopie wie deine „Helle Edition\", nur aus der düsteren Perspektive erzählt – Live-Mitschnitt aus dem Berliner Mehringhof-Theater.",
-  "tags": {
-   "genres": [
-    "Science-Fiction",
-    "Satire"
-   ],
-   "stimmung": [
-    "schräg",
-    "scharf"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Gesellschaft",
-    "Wissenschaft"
-   ],
-   "anlass": [],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B075F1VM93",
-  "audible_url": "https://www.audible.de/pd/B075F2NCQP",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-13"
- },
- {
-  "id": "r-B0GZHDXQBZ",
-  "asin": "B0GZHDXQBZ",
-  "titel": "Die Schweiz ist nicht genug",
-  "autor": "Moritz Matthies",
-  "sprecher": "Christoph Maria Herbst",
-  "begruendung": "Band 11 der Erdmännchen-Krimikomödie, von Christoph Maria Herbst gelesen – leicht wie Martin Rütters „Freispruch!\", nur mit Bodyguard-Erdmännchen in den Schweizer Alpen.",
-  "tags": {
-   "genres": [
-    "Krimi",
-    "Comedy"
-   ],
-   "stimmung": [
-    "charmant",
-    "witzig"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Tiere",
-    "Abenteuer"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B0B1QLPC9V",
-  "audible_url": "https://www.audible.de/pd/B0GZHDXQBZ",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-13"
- },
- {
-  "id": "r-B00D5U9YMM",
-  "asin": "B00D5U9YMM",
-  "titel": "Power: Die 48 Gesetze der Macht",
-  "autor": "Robert Greene",
-  "sprecher": "Emmanuel Zimmermann",
-  "begruendung": "48 zeitlose Machtprinzipien, historisch hergeleitet – im selben Erfolgs-Strategie-Geist wie deine Musk-Biografie, nur als universelles Regelwerk.",
-  "tags": {
-   "genres": [
-    "Sachbuch"
-   ],
-   "stimmung": [
-    "klug",
-    "provokant"
-   ],
-   "laenge": "episch",
-   "themen": [
-    "Wirtschaft",
-    "Gesellschaft"
-   ],
-   "anlass": [
-    "lange Reise"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B017K8W5PM",
-  "audible_url": "https://www.audible.de/pd/B00D5U9YMM",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-13"
- },
- {
   "id": "r-B0DPR6GDFP",
   "asin": "B0DPR6GDFP",
   "titel": "Das Erbe von Winterfell",
@@ -6513,5 +6361,155 @@
   "audible_url": "https://www.audible.de/pd/B0B152C94L",
   "regal": "serien-fortsetzung",
   "aufgenommen_am": "2026-12-11"
+ },
+ {
+  "id": "r-B00719A9HW",
+  "asin": "B00719A9HW",
+  "titel": "Sams in Gefahr",
+  "autor": "Paul Maar",
+  "sprecher": "Rufus Beck",
+  "begruendung": "Rufus Beck liest den frechen Wunschpunkt-Kobold – ein Klassiker zum gemeinsamen Hören, der die gleiche warme Familienstimmung hat wie euer NEINhorn zum Vorlesen.",
+  "tags": {
+   "genres": [
+    "Kinder"
+   ],
+   "stimmung": [
+    "witzig",
+    "herzerwärmend"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Familie",
+    "Abenteuer"
+   ],
+   "anlass": [
+    "mit den Kindern"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B0CW9WXKDF",
+  "audible_url": "https://www.audible.de/pd/B00719A9HW",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-12"
+ },
+ {
+  "id": "r-B0BDZ5QZXG",
+  "asin": "B0BDZ5QZXG",
+  "titel": "Das Sams und die große Weihnachtssuche",
+  "autor": "Paul Maar",
+  "sprecher": "Monty Arnold",
+  "begruendung": "Mitten im Dezember passt diese Weihnachtssuche des Sams gut – genauso warmherzig-chaotisch wie euer NEINhorn, nur mit Schnee.",
+  "tags": {
+   "genres": [
+    "Kinder"
+   ],
+   "stimmung": [
+    "witzig",
+    "herzerwärmend"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Familie",
+    "Abenteuer"
+   ],
+   "anlass": [
+    "mit den Kindern"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B0CW9WXKDF",
+  "audible_url": "https://www.audible.de/pd/B0BDZ5QZXG",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-12"
+ },
+ {
+  "id": "r-B07X6JCMR3",
+  "asin": "B07X6JCMR3",
+  "titel": "Das kleine Gespenst, Teil 2",
+  "autor": "Otfried Preußler, Jürgen Nola",
+  "sprecher": "Guido Gallmann, Tim Felix Sievers, Petra-Janina Schultz, Marco Nola, Hans Kemner, Michael Habeck",
+  "begruendung": "Preußlers Gruselkomödie als vollbesetztes Hörspiel – ein Generationen-Klassiker zum gemeinsamen Hören, bei dem auch ihr als Eltern mithören wollt.",
+  "tags": {
+   "genres": [
+    "Kinder"
+   ],
+   "stimmung": [
+    "witzig",
+    "spannend"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Abenteuer",
+    "Familie"
+   ],
+   "anlass": [
+    "mit den Kindern"
+   ],
+   "form": "Hörspiel"
+  },
+  "aehnlich_wie": null,
+  "audible_url": "https://www.audible.de/pd/B07X6JCMR3",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-12"
+ },
+ {
+  "id": "r-B0G48NYJ9X",
+  "asin": "B0G48NYJ9X",
+  "titel": "Pippi Langstrumpf",
+  "autor": "Astrid Lindgren",
+  "sprecher": "Laura Maire, Peter Fricke, Lea Sprick, Flemming Stein, Peter Kirchberger, Andreas von der Meden, Marion Elskis, Jens Scheiblich, Achim Schülke",
+  "begruendung": "Der Lindgren-Klassiker als starbesetztes Hörspiel – dieselbe warme Familien-Hörstunde wie bei eurer „Pettersson und Findus\"-Box.",
+  "tags": {
+   "genres": [
+    "Kinder"
+   ],
+   "stimmung": [
+    "witzig",
+    "herzerwärmend"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Abenteuer",
+    "Familie"
+   ],
+   "anlass": [
+    "mit den Kindern"
+   ],
+   "form": "Hörspiel"
+  },
+  "aehnlich_wie": "B0BHZJB8W6",
+  "audible_url": "https://www.audible.de/pd/B0G48NYJ9X",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-12"
+ },
+ {
+  "id": "r-3837366596",
+  "asin": "3837366596",
+  "titel": "Die Olchis im Land der Riesenkraken",
+  "autor": "Erhard Dietl",
+  "sprecher": "Nadine Schreier, Wolf Frass, Dagmar Dreke, Jens Wendland, Eva Michaelis",
+  "begruendung": "Schmuddelig-liebenswertes Olchis-Abenteuer unter Wasser – die gleiche warme Hörspiel-Mischung wie bei eurer „Pettersson und Findus\"-Box.",
+  "tags": {
+   "genres": [
+    "Kinder"
+   ],
+   "stimmung": [
+    "witzig",
+    "herzerwärmend"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Abenteuer",
+    "Familie"
+   ],
+   "anlass": [
+    "mit den Kindern"
+   ],
+   "form": "Hörspiel"
+  },
+  "aehnlich_wie": "B0BHZJB8W6",
+  "audible_url": "https://www.audible.de/pd/3837366596",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-12"
  }
 ]
