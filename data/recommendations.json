@@ -6511,5 +6511,152 @@
   "audible_url": "https://www.audible.de/pd/3837366596",
   "regal": "geschmacks-match",
   "aufgenommen_am": "2026-12-12"
+ },
+ {
+  "id": "r-B0085JU2ME",
+  "asin": "B0085JU2ME",
+  "titel": "Als Strohhalme noch aus Stroh waren: Eine Kindheit in Südtirol",
+  "autor": "Konrad Beikircher",
+  "sprecher": "Konrad Beikircher",
+  "begruendung": "Beikirchers persönlichste Platte: eine Kindheit in Südtirol der 50er, ruhig erzählt wie seine „Rheinische Neunte\" – nur diesmal autobiografisch statt musikalisch.",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "entspannend",
+    "herzerwärmend"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Geschichte",
+    "Familie"
+   ],
+   "anlass": [
+    "zum Einschlafen"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B004UVUCSA",
+  "audible_url": "https://www.audible.de/pd/B0085JU2ME",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-13"
+ },
+ {
+  "id": "r-B01C47XGNY",
+  "asin": "B01C47XGNY",
+  "titel": "Mehr vom Tag",
+  "autor": "Horst Evers",
+  "sprecher": "Horst Evers",
+  "begruendung": "Noch mehr Evers'sche Radiostücke, direkt im Geiste von „Für Eile fehlt mir die Zeit\" – kurze Alltagsabsurditäten zum Wegdösen.",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig",
+    "entspannend"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Alltag"
+   ],
+   "anlass": [
+    "zum Einschlafen"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B00AAGQQ0W",
+  "audible_url": "https://www.audible.de/pd/B01C47XGNY",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-13"
+ },
+ {
+  "id": "r-B00NGOUSE0",
+  "asin": "B00NGOUSE0",
+  "titel": "Gefühltes Wissen",
+  "autor": "Horst Evers",
+  "sprecher": "Horst Evers",
+  "begruendung": "Evers' frühe Radiotexte von 2005 – dieselbe leise Untertreibung wie in „Ich bin ja keiner, der sich an die große Glocke hängt\".",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig",
+    "entspannend"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Alltag"
+   ],
+   "anlass": [
+    "zum Einschlafen"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B0B9SWLHGF",
+  "audible_url": "https://www.audible.de/pd/B00NGOUSE0",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-13"
+ },
+ {
+  "id": "r-B004UWPQIA",
+  "asin": "B004UWPQIA",
+  "titel": "Was ist eigentlich Glück? u.a.",
+  "autor": "Eckart von Hirschhausen, Vince Ebert",
+  "sprecher": "Eckart von Hirschhausen, Vince Ebert",
+  "begruendung": "Nach der Pinguin-Parabel wieder Hirschhausen, dieses Mal zusammen mit Vince Ebert zur Frage, was Glück eigentlich ist – kurz, warm und zum Eindösen geeignet.",
+  "tags": {
+   "genres": [
+    "Sachbuch"
+   ],
+   "stimmung": [
+    "herzerwärmend",
+    "entspannend"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Wissenschaft",
+    "Alltag"
+   ],
+   "anlass": [
+    "zum Einschlafen"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B0F3JGZR22",
+  "audible_url": "https://www.audible.de/pd/B004UWPQIA",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-13"
+ },
+ {
+  "id": "r-B004UV4UHY",
+  "asin": "B004UV4UHY",
+  "titel": "Kosmologie für Fußgänger",
+  "autor": "Harald Lesch",
+  "sprecher": "Harald Lesch, Jörn Müller",
+  "begruendung": "Lesch in voller Länge statt der einzelnen Alpha-Centauri-Folge – dieselbe ruhige Erklärstimme, nur diesmal die ganze Reise vom Urknall bis zur Erde.",
+  "tags": {
+   "genres": [
+    "Sachbuch"
+   ],
+   "stimmung": [
+    "entspannend",
+    "sachlich"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Wissenschaft"
+   ],
+   "anlass": [
+    "zum Einschlafen"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B07RDVXGJS",
+  "audible_url": "https://www.audible.de/pd/B004UV4UHY",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-13"
  }
 ]
