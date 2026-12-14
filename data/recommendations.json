@@ -6658,5 +6658,153 @@
   "audible_url": "https://www.audible.de/pd/B004UV4UHY",
   "regal": "geschmacks-match",
   "aufgenommen_am": "2026-12-13"
+ },
+ {
+  "id": "r-B0GYFS4QXT",
+  "asin": "B0GYFS4QXT",
+  "titel": "Filmriss auf Immenhof",
+  "autor": "Karsten Dusse",
+  "sprecher": "Karsten Dusse",
+  "begruendung": "Vom Autor von „Achtsam morden\" – ein neuer Krimi mit demselben schwarzen Alltagshumor wie dein „Tod unter Gurken\", diesmal auf dem Ponyhof mit Filmriss und abgetrennter Hand.",
+  "tags": {
+   "genres": [
+    "Krimi",
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig",
+    "spannend"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Krimi-Fälle",
+    "Alltag"
+   ],
+   "anlass": [
+    "fürs Auto"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B06XCFQJ2B",
+  "audible_url": "https://www.audible.de/pd/B0GYFS4QXT",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-14"
+ },
+ {
+  "id": "r-B0HVB42WGP",
+  "asin": "B0HVB42WGP",
+  "titel": "Sam Altman",
+  "autor": "Keach Hagey",
+  "sprecher": "Michael J. Diekmann",
+  "begruendung": "Michael J. Diekmann liest hier Sam Altmans OpenAI-Geschichte – dieselbe Stimme, die dir schon „Wie Elon Musk die Welt verändert\" nahegebracht hat.",
+  "tags": {
+   "genres": [
+    "Biografie",
+    "Wirtschaft"
+   ],
+   "stimmung": [
+    "informativ"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Wirtschaft",
+    "Wissenschaft"
+   ],
+   "anlass": [
+    "fürs Auto"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B017K8W5PM",
+  "audible_url": "https://www.audible.de/pd/B0HVB42WGP",
+  "regal": "lieblingsautor",
+  "aufgenommen_am": "2026-12-14"
+ },
+ {
+  "id": "r-B0DN1YD13X",
+  "asin": "B0DN1YD13X",
+  "titel": "Source Code",
+  "autor": "Bill Gates",
+  "sprecher": "Oliver Siebeck",
+  "begruendung": "Bill Gates erzählt von seinen Anfängen vor Microsoft – Gründerstoff in derselben Liga wie dein „Wie Elon Musk die Welt verändert\".",
+  "tags": {
+   "genres": [
+    "Biografie",
+    "Wirtschaft"
+   ],
+   "stimmung": [
+    "informativ",
+    "nachdenklich"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Wirtschaft",
+    "Wissenschaft"
+   ],
+   "anlass": [
+    "fürs Auto"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B017K8W5PM",
+  "audible_url": "https://www.audible.de/pd/B0DN1YD13X",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-14"
+ },
+ {
+  "id": "r-3962671722",
+  "asin": "3962671722",
+  "titel": "Meine Geschichte. Der Weg zum erfolgreichsten Einzelhändler der Welt",
+  "autor": "Sam Walton",
+  "sprecher": "Peter Wolter",
+  "begruendung": "Waltons eigene Geschichte vom Tante-Emma-Laden zu Walmart – Unternehmerstoff im Geiste von „Wie Elon Musk die Welt verändert\".",
+  "tags": {
+   "genres": [
+    "Biografie",
+    "Wirtschaft"
+   ],
+   "stimmung": [
+    "informativ",
+    "inspirierend"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Wirtschaft"
+   ],
+   "anlass": [
+    "fürs Auto"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B017K8W5PM",
+  "audible_url": "https://www.audible.de/pd/3962671722",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-14"
+ },
+ {
+  "id": "r-B0HDPGMSLK",
+  "asin": "B0HDPGMSLK",
+  "titel": "MR. BOOMBASTI",
+  "autor": "Bastian Bielendorfer",
+  "sprecher": "Bastian Bielendorfer",
+  "begruendung": "Bielendorfers neuestes Bühnenprogramm volles Tempo – nach „Die große Pause\" und „Lehrerkind\" schon dein dritter Bielendorfer im Regal.",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Alltag"
+   ],
+   "anlass": [],
+   "form": "Bühnenprogramm"
+  },
+  "aehnlich_wie": "3833879343",
+  "audible_url": "https://www.audible.de/pd/B0HDPGMSLK",
+  "regal": "lieblingsautor",
+  "aufgenommen_am": "2026-12-14"
  }
 ]
