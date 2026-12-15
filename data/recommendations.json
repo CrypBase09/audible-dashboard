@@ -6806,5 +6806,125 @@
   "audible_url": "https://www.audible.de/pd/B0HDPGMSLK",
   "regal": "lieblingsautor",
   "aufgenommen_am": "2026-12-14"
+ },
+ {
+  "id": "r-B0G5Q3FW49",
+  "asin": "B0G5Q3FW49",
+  "titel": "Mein Name ist Buddy - Die Welt aus Sicht eines Golden Retrievers",
+  "autor": "André Ullmann",
+  "sprecher": "Bernd Körner",
+  "begruendung": "Tierische Alltagskomik mit Herz, wie ihr sie von „Der König der Tiere” und „Fiese Viecher” kennt - diesmal aus Hundeperspektive erzählt.",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "herzerwärmend",
+    "witzig"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Tiere",
+    "Familie"
+   ],
+   "anlass": [
+    "mit den Kindern"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": null,
+  "audible_url": "https://www.audible.de/pd/B0G5Q3FW49",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-15"
+ },
+ {
+  "id": "r-B00FALCEOE",
+  "asin": "B00FALCEOE",
+  "titel": "Kater Brown und die Klostermorde",
+  "autor": "Ralph Sander",
+  "sprecher": "Bernd Reheuser",
+  "begruendung": "Gemütlicher Katzenkrimi im Stil von „Tod unter Gurken” - der Auftakt der Kater-Brown-Reihe, falls dir ermittelnde Tiere mit Lokalkolorit gefallen.",
+  "tags": {
+   "genres": [
+    "Krimi"
+   ],
+   "stimmung": [
+    "charmant",
+    "skurril"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Krimi-Fälle",
+    "Tiere"
+   ],
+   "anlass": [
+    "fürs Auto"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": null,
+  "audible_url": "https://www.audible.de/pd/B00FALCEOE",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-15"
+ },
+ {
+  "id": "r-B01KI0WX3S",
+  "asin": "B01KI0WX3S",
+  "titel": "Saukatz: Frau Merkel und der Kommissar",
+  "autor": "Kaspar Panizza",
+  "sprecher": "Thomas Birnstiel",
+  "begruendung": "Bissig-schräger Katzenkrimi im Ton von Torsten Sträter oder Marc-Uwe Klings Kriminalfall „VIEWS” - nur mit frechem Kater statt Känguru.",
+  "tags": {
+   "genres": [
+    "Krimi"
+   ],
+   "stimmung": [
+    "bissig",
+    "skurril"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Krimi-Fälle",
+    "Tiere"
+   ],
+   "anlass": [
+    "fürs Auto"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": null,
+  "audible_url": "https://www.audible.de/pd/B01KI0WX3S",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-15"
+ },
+ {
+  "id": "r-B09VPNG1V8",
+  "asin": "B09VPNG1V8",
+  "titel": "Miez Marple und die Kralle des Bösen",
+  "autor": "Fabian Navarro",
+  "sprecher": "Britta Steffenhagen",
+  "begruendung": "Eine Miss-Marple-Parodie mit ermittelnder Katze - witzige Krimikost in derselben Ecke wie „Tod unter Gurken” oder Kai Magnus Stings Hörspiele.",
+  "tags": {
+   "genres": [
+    "Krimi"
+   ],
+   "stimmung": [
+    "witzig",
+    "skurril"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Krimi-Fälle",
+    "Tiere"
+   ],
+   "anlass": [
+    "fürs Auto"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": null,
+  "audible_url": "https://www.audible.de/pd/B09VPNG1V8",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-15"
  }
 ]
