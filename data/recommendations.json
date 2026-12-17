@@ -2699,218 +2699,6 @@
   "aufgenommen_am": "2026-11-18"
  },
  {
-  "id": "r-B0GYSSSJ5C",
-  "asin": "B0GYSSSJ5C",
-  "titel": "Auserzählt? Wie künstliche Intelligenz die Kultur abschafft",
-  "autor": "Richard David Precht",
-  "sprecher": "Richard David Precht",
-  "begruendung": "Precht fragt, was von Kultur übrig bleibt, wenn KI nicht nur schneller, sondern kreativer arbeitet als wir – ein kompakter Diskussionsanstoß für zwischendurch, abseits von Comedy und Krimi.",
-  "tags": {
-   "genres": [
-    "Sachbuch"
-   ],
-   "stimmung": [
-    "klug"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Gesellschaft",
-    "Wissenschaft"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": null,
-  "audible_url": "https://www.audible.de/pd/Auserzaehlt-Hoerbuch/B0GYSSSJ5C",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-18"
- },
- {
-  "id": "r-B0G64NL4M1",
-  "asin": "B0G64NL4M1",
-  "titel": "Lovely Rita",
-  "autor": "Frank Goosen",
-  "sprecher": "Frank Goosen",
-  "begruendung": "Noch ein Ruhrpott-Abend von Goosen, diesmal als Kneipenroman mit drei Frauenschicksalen – derselbe warme, trockene Ton wie in „Radio Heimat\", nur mit mehr Handlung.",
-  "tags": {
-   "genres": [
-    "Belletristik",
-    "Comedy"
-   ],
-   "stimmung": [
-    "witzig",
-    "entspannend"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Ruhrpott",
-    "Alltag"
-   ],
-   "anlass": [
-    "beim Bügeln"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B004UXE5N6",
-  "audible_url": "https://www.audible.de/pd/Lovely-Rita-Hoerbuch/B0G64NL4M1",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-18"
- },
- {
-  "id": "r-B08W2DMM29",
-  "asin": "B08W2DMM29",
-  "titel": "Revolution",
-  "autor": "Atze Schröder",
-  "sprecher": "Atze Schröder",
-  "begruendung": "Live vor 10.000 Fans in der König-Pilsener-Arena – wenn dir Mario Barths deftige Alltags-Wahrheiten gefallen, trifft dich Atze Schröders Wut übers Großstadt-Chaos genauso.",
-  "tags": {
-   "genres": [
-    "Comedy"
-   ],
-   "stimmung": [
-    "frech",
-    "witzig"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Alltag",
-    "Gesellschaft"
-   ],
-   "anlass": [
-    "beim Bügeln"
-   ],
-   "form": "Bühnenprogramm"
-  },
-  "aehnlich_wie": "B08QQCK9HK",
-  "audible_url": "https://www.audible.de/pd/Revolution-Hoerbuch/B08W2DMM29",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-19"
- },
- {
-  "id": "r-B0788S7M78",
-  "asin": "B0788S7M78",
-  "titel": "kenn ick.",
-  "autor": "Felix Lobrecht",
-  "sprecher": "Felix Lobrecht",
-  "begruendung": "Trockene Neukölln-Geschichten ganz ohne Kostüm und Requisiten – dieselbe lakonische Beobachtungsgabe wie bei deinem geliebten Paul Bokowski, nur Berliner Beton statt Feuilleton.",
-  "tags": {
-   "genres": [
-    "Comedy"
-   ],
-   "stimmung": [
-    "trocken",
-    "ehrlich"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Alltag",
-    "Gesellschaft"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Bühnenprogramm"
-  },
-  "aehnlich_wie": "3863912853",
-  "audible_url": "https://www.audible.de/pd/kenn-ick-Hoerbuch/B0788S7M78",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-19"
- },
- {
-  "id": "r-B00N10MZ40",
-  "asin": "B00N10MZ40",
-  "titel": "Kebabbel net",
-  "autor": "Bülent Ceylan",
-  "sprecher": "Bülent Ceylan",
-  "begruendung": "Mampfred, Hassan und die Gräfin in neuen Sketchen – dieselbe Lust an schrägen Figuren-Parodien wie bei Ceylans „Kronk”, das du schon gemerkt hast.",
-  "tags": {
-   "genres": [
-    "Comedy"
-   ],
-   "stimmung": [
-    "schräg",
-    "frech"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Alltag",
-    "Gesellschaft"
-   ],
-   "anlass": [
-    "beim Bügeln"
-   ],
-   "form": "Bühnenprogramm"
-  },
-  "aehnlich_wie": "B07D4JQZDV",
-  "audible_url": "https://www.audible.de/pd/Kebabbel-net-Hoerbuch/B00N10MZ40",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-19"
- },
- {
-  "id": "r-B00OY20PD2",
-  "asin": "B00OY20PD2",
-  "titel": "Nuhr die Wahrheit",
-  "autor": "Dieter Nuhr",
-  "sprecher": "Dieter Nuhr",
-  "begruendung": "Nur ein Mann, ein Mikro und schonungslose Wahrheiten über Glauben, Liebe und Spreewald-Gurken – genau der kluge Witz, der dich schon bei „Nuhr nach vorn” gepackt hat.",
-  "tags": {
-   "genres": [
-    "Comedy",
-    "Kabarett"
-   ],
-   "stimmung": [
-    "klug",
-    "scharf"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Wissenschaft",
-    "Gesellschaft"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Bühnenprogramm"
-  },
-  "aehnlich_wie": "B01FUMRIIY",
-  "audible_url": "https://www.audible.de/pd/Nuhr-die-Wahrheit-Hoerbuch/B00OY20PD2",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-19"
- },
- {
-  "id": "r-B00XI14LWQ",
-  "asin": "B00XI14LWQ",
-  "titel": "Tür zu!",
-  "autor": "Urban Priol",
-  "sprecher": "Urban Priol",
-  "begruendung": "„Leiden halbieren, Lachen verdoppeln” – Priols Ritt durch Steuerspar-Modelle und Terror-Flats passt zu deiner Vorliebe für sein bissiges „TILT!”.",
-  "tags": {
-   "genres": [
-    "Kabarett",
-    "Satire"
-   ],
-   "stimmung": [
-    "politisch",
-    "bissig"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Politik",
-    "Gesellschaft"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Bühnenprogramm"
-  },
-  "aehnlich_wie": "B0GF88R5SB",
-  "audible_url": "https://www.audible.de/pd/Tuer-zu-Hoerbuch/B00XI14LWQ",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-19"
- },
- {
   "id": "r-B0HGGBN9GF",
   "asin": "B0HGGBN9GF",
   "titel": "Fleischpflanzerl-Misere",
@@ -7075,5 +6863,154 @@
   "audible_url": "https://www.audible.de/pd/B0GDQVZQK6",
   "regal": "geschmacks-match",
   "aufgenommen_am": "2026-12-16"
+ },
+ {
+  "id": "r-B0B1QLZVGM",
+  "asin": "B0B1QLZVGM",
+  "titel": "Die drei ??? und der grüne Geist",
+  "autor": "N.N.",
+  "sprecher": "Oliver Rohrbeck, Jens Wawrczeck, Andreas Fröhlich",
+  "begruendung": "Nach TKKG Junior und Pumuckl der nächste Schritt bei den Kinder-Krimihörspielen: \"Die drei ???\" ermitteln rund um ein Gespenst, eine Perlenkette und eine Entführung.",
+  "tags": {
+   "genres": [
+    "Kinder",
+    "Krimi"
+   ],
+   "stimmung": [
+    "spannend"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Krimi-Fälle",
+    "Abenteuer"
+   ],
+   "anlass": [
+    "mit den Kindern"
+   ],
+   "form": "Hörspiel"
+  },
+  "aehnlich_wie": null,
+  "audible_url": "https://www.audible.de/pd/B0B1QLZVGM",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-17"
+ },
+ {
+  "id": "r-B006TCIUXC",
+  "asin": "B006TCIUXC",
+  "titel": "Benjamin Blümchen als Busfahrer",
+  "autor": "Vincent Andreas",
+  "sprecher": "Jürgen Kluckert, Katja Primel, Marie Bierstedt",
+  "begruendung": "Passt zu Pumuckl und den Olchis im Regal: ein weiterer Kinder-Hörspiel-Klassiker, in dem Benjamin als Buschauffeur für Chaos und Lacher sorgt.",
+  "tags": {
+   "genres": [
+    "Kinder"
+   ],
+   "stimmung": [
+    "witzig",
+    "herzerwärmend"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Familie",
+    "Abenteuer"
+   ],
+   "anlass": [
+    "mit den Kindern"
+   ],
+   "form": "Hörspiel"
+  },
+  "aehnlich_wie": null,
+  "audible_url": "https://www.audible.de/pd/B006TCIUXC",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-17"
+ },
+ {
+  "id": "r-B0B1QLCKZD",
+  "asin": "B0B1QLCKZD",
+  "titel": "Fünf Freunde und das Geheimnis des Winterwaldes",
+  "autor": "Enid Blyton, Katrin McClean",
+  "sprecher": "Lutz Mackensy, Ivo Möller, Jannik Endemann, Theresa Underberg, Alexandra Garcia",
+  "begruendung": "Winterliches Hörspiel-Abenteuer passend zur Jahreszeit – wie Pumuckl und Findus ein Klassiker zum gemeinsamen Hören, nur mit den fünf Freunden auf Spurensuche im Schnee.",
+  "tags": {
+   "genres": [
+    "Kinder"
+   ],
+   "stimmung": [
+    "spannend",
+    "herzerwärmend"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Abenteuer",
+    "Familie"
+   ],
+   "anlass": [
+    "mit den Kindern"
+   ],
+   "form": "Hörspiel"
+  },
+  "aehnlich_wie": null,
+  "audible_url": "https://www.audible.de/pd/B0B1QLCKZD",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-17"
+ },
+ {
+  "id": "r-3732441997",
+  "asin": "3732441997",
+  "titel": "Der kleine Vampir",
+  "autor": "Angela Sommer-Bodenburg",
+  "sprecher": "Katharina Thalbach",
+  "begruendung": "Ein sanft-gruseliger Kinderbuch-Klassiker, von Katharina Thalbach warmherzig gelesen – eine ruhige Gutenachtgeschichte, die neben Findus und dem Käpt’n Blaubär ins Regal passt.",
+  "tags": {
+   "genres": [
+    "Kinder"
+   ],
+   "stimmung": [
+    "herzerwärmend",
+    "spannend"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Abenteuer",
+    "Familie"
+   ],
+   "anlass": [
+    "zum Einschlafen"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": null,
+  "audible_url": "https://www.audible.de/pd/3732441997",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-17"
+ },
+ {
+  "id": "r-B004V222F4",
+  "asin": "B004V222F4",
+  "titel": "Mit Hass gekocht",
+  "autor": "Heinz Strunk",
+  "sprecher": "Heinz Strunk",
+  "begruendung": "Strunk spricht, spielt und vertont 26 schräge Alltags-Miniaturen komplett allein – genauso schrullig-kompromisslos wie Sträters Ceran-Geschichten, nur noch kürzer und bissiger.",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "schräg",
+    "witzig"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Alltag"
+   ],
+   "anlass": [
+    "beim Bügeln"
+   ],
+   "form": "Hörspiel"
+  },
+  "aehnlich_wie": null,
+  "audible_url": "https://www.audible.de/pd/B004V222F4",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-17"
  }
 ]
