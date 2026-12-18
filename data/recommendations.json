@@ -7012,5 +7012,146 @@
   "audible_url": "https://www.audible.de/pd/B004V222F4",
   "regal": "geschmacks-match",
   "aufgenommen_am": "2026-12-17"
+ },
+ {
+  "id": "r-B01M2ZC9NR",
+  "asin": "B01M2ZC9NR",
+  "titel": "Das schönste Weihnachten überhaupt",
+  "autor": "Sven Nordqvist",
+  "sprecher": "Ursula Illert, Stefan Kurt, Marianne Sägebrecht, Max Herbrechter",
+  "begruendung": "Noch eine Pettersson-und-Findus-Hörspielfolge zur Weihnachtszeit – die perfekte Ergänzung zu eurer 10er-Box, genau jetzt im Dezember.",
+  "tags": {
+   "genres": [
+    "Kinder"
+   ],
+   "stimmung": [
+    "herzerwärmend",
+    "witzig"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Familie"
+   ],
+   "anlass": [
+    "mit den Kindern"
+   ],
+   "form": "Hörspiel"
+  },
+  "aehnlich_wie": "B0BHZJB8W6",
+  "audible_url": "https://www.audible.de/pd/Das-schoenste-Weihnachten-ueberhaupt-Hoerbuch/B01M2ZC9NR",
+  "regal": "serien-fortsetzung",
+  "aufgenommen_am": "2026-12-18"
+ },
+ {
+  "id": "r-B00IZGME3W",
+  "asin": "B00IZGME3W",
+  "titel": "Jubiläums-Edition. Das Original-Hörspiel zur TV-Serie",
+  "autor": "Sven Nordqvist",
+  "sprecher": "Thomas Karallus, Lilian Brock, Horst Raspe, Harald Leipnitz",
+  "begruendung": "Eine weitere Pettersson-und-Findus-Folge mit der klassischen TV-Serien-Besetzung, als Ergänzung zu eurer 10er-Box.",
+  "tags": {
+   "genres": [
+    "Kinder"
+   ],
+   "stimmung": [
+    "herzerwärmend",
+    "witzig"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Familie"
+   ],
+   "anlass": [
+    "mit den Kindern"
+   ],
+   "form": "Hörspiel"
+  },
+  "aehnlich_wie": "B0BHZJB8W6",
+  "audible_url": "https://www.audible.de/pd/Jubilaeums-Edition-Pettersson-und-Findus-Hoerbuch/B00IZGME3W",
+  "regal": "serien-fortsetzung",
+  "aufgenommen_am": "2026-12-18"
+ },
+ {
+  "id": "r-B0FG2VZ7VM",
+  "asin": "B0FG2VZ7VM",
+  "titel": "Qwert",
+  "autor": "Walter Moers",
+  "sprecher": "Andreas Fröhlich",
+  "begruendung": "Andreas Fröhlich, der euch schon Obamas „Ein verheißenes Land“ gelesen hat, übernimmt hier Walter Moers' neuen Fantasy-Wälzer.",
+  "tags": {
+   "genres": [
+    "Fantasy"
+   ],
+   "stimmung": [
+    "witzig",
+    "spannend"
+   ],
+   "laenge": "episch",
+   "themen": [
+    "Abenteuer"
+   ],
+   "anlass": [
+    "lange Reise"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "3844542078",
+  "audible_url": "https://www.audible.de/pd/Qwert-German-Edition-Hoerbuch/B0FG2VZ7VM",
+  "regal": "lieblingsautor",
+  "aufgenommen_am": "2026-12-18"
+ },
+ {
+  "id": "r-3745312015",
+  "asin": "3745312015",
+  "titel": "Hoeneß",
+  "autor": "Patrick Strasser, Günter Klein",
+  "sprecher": "Michael A. Grimm",
+  "begruendung": "Eine weitere Fußball-Biografie fürs Regal, in der Tradition von Ibrahimovics „Adrenalin“ – diesmal der Bayern-Patriarch.",
+  "tags": {
+   "genres": [
+    "Biografie"
+   ],
+   "stimmung": [
+    "spannend"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Sport"
+   ],
+   "anlass": [],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B09VPYXHRC",
+  "audible_url": "https://www.audible.de/pd/Hoeness-Hoerbuch/3745312015",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-18"
+ },
+ {
+  "id": "r-3864846021",
+  "asin": "3864846021",
+  "titel": "Miro",
+  "autor": "Ronald Reng",
+  "sprecher": "Hanno Koffler",
+  "begruendung": "Noch eine Fußballer-Biografie wie „Adrenalin“ – diesmal Miroslav Klose, erzählt von seinem Biografen Ronald Reng.",
+  "tags": {
+   "genres": [
+    "Biografie"
+   ],
+   "stimmung": [
+    "spannend"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Sport"
+   ],
+   "anlass": [
+    "lange Reise"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B09VPYXHRC",
+  "audible_url": "https://www.audible.de/pd/Miro-Hoerbuch/3864846021",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-18"
  }
 ]
