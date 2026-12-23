@@ -2789,157 +2789,6 @@
   "aufgenommen_am": "2026-11-20"
  },
  {
-  "id": "r-B07CJGPMDF",
-  "asin": "B07CJGPMDF",
-  "titel": "Weltmeister ohne Talent",
-  "autor": "Per Mertesacker, Raphael Honigstein",
-  "sprecher": "Oliver E. Schönfeld",
-  "begruendung": "Nach Zlatans Adrenalin eine ganz andere Fußballerseele: Mertesacker erzählt leise und selbstironisch, wie er trotz angeblich fehlendem Talent Weltmeister wurde.",
-  "tags": {
-   "genres": [
-    "Biografie",
-    "Sport"
-   ],
-   "stimmung": [
-    "ehrlich",
-    "selbstironisch"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Sport"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B09VPYXHRC",
-  "audible_url": "https://www.audible.de/pd/B07CJGPMDF",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-24"
- },
- {
-  "id": "r-B076T9WHLB",
-  "asin": "B076T9WHLB",
-  "titel": "»Ich mag, wenn's kracht.« Jürgen Klopp. Die Biographie",
-  "autor": "Raphael Honigstein",
-  "sprecher": "Achim Buch",
-  "begruendung": "Noch eine Fußball-Biografie für die Adrenalin-Spur, dieses Mal von der Trainerbank aus: wie Klopp mit Emotion und Taktik ganze Stadien mitreißt.",
-  "tags": {
-   "genres": [
-    "Biografie",
-    "Sport"
-   ],
-   "stimmung": [
-    "mutig",
-    "persönlich"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Sport"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B09VPYXHRC",
-  "audible_url": "https://www.audible.de/pd/B076T9WHLB",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-24"
- },
- {
-  "id": "r-B0CHWLSV1Z",
-  "asin": "B0CHWLSV1Z",
-  "titel": "Dann zeige ich es euch eben auf dem Platz",
-  "autor": "Alexandra Popp",
-  "sprecher": "Bettina Storm",
-  "begruendung": "Die dritte Variante der Fußball-Spur: Popps Weg im Frauenfußball ist genauso kämpferisch wie Zlatans Adrenalin, nur mit einer ganz eigenen Geschichte von Durchhalten.",
-  "tags": {
-   "genres": [
-    "Biografie",
-    "Sport"
-   ],
-   "stimmung": [
-    "mutig",
-    "inspirierend"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Sport",
-    "Gesellschaft"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B09VPYXHRC",
-  "audible_url": "https://www.audible.de/pd/B0CHWLSV1Z",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-24"
- },
- {
-  "id": "r-3844928219",
-  "asin": "3844928219",
-  "titel": "Pfoten vom Tisch!",
-  "autor": "Hape Kerkeling",
-  "sprecher": "Hape Kerkeling",
-  "begruendung": "Was Martin Rütters Freispruch! für Hunde ist, macht Kerkeling hier für Katzen – warmherzige, selbst erzählte Alltagsgeschichten mit eigensinnigen Mitbewohnern.",
-  "tags": {
-   "genres": [
-    "Comedy"
-   ],
-   "stimmung": [
-    "warmherzig",
-    "witzig"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Tiere",
-    "Alltag"
-   ],
-   "anlass": [
-    "beim Bügeln"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B0B1QLPC9V",
-  "audible_url": "https://www.audible.de/pd/3844928219",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-24"
- },
- {
-  "id": "r-B004V6JPAA",
-  "asin": "B004V6JPAA",
-  "titel": "Schmitz' Katze",
-  "autor": "Ralf Schmitz",
-  "sprecher": "Ralf Schmitz",
-  "begruendung": "Noch eine Katzen-Variante von Martin Rütters Hunde-Humor: 23 Jahre Zusammenleben mit einer Katze, selbst erzählt und kurz genug für einen Bügelabend.",
-  "tags": {
-   "genres": [
-    "Comedy"
-   ],
-   "stimmung": [
-    "witzig",
-    "charmant"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Tiere",
-    "Alltag"
-   ],
-   "anlass": [
-    "beim Bügeln"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B0B1QLPC9V",
-  "audible_url": "https://www.audible.de/pd/B004V6JPAA",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-24"
- },
- {
   "id": "r-B0C4FY4YSW",
   "asin": "B0C4FY4YSW",
   "titel": "Zons-Thriller 1-3 – Der Puzzlemörder von Zons, Erntezeit, Kalter Zwilling",
@@ -7162,5 +7011,149 @@
   "audible_url": "https://www.audible.de/pd/B007K5DUFA",
   "regal": "lieblingsautor",
   "aufgenommen_am": "2026-12-22"
+ },
+ {
+  "id": "r-3780208709",
+  "asin": "3780208709",
+  "titel": "Winnetou I auf Bayrisch!",
+  "autor": "Wolfgang Berger",
+  "sprecher": "Wolfgang Berger",
+  "begruendung": "Wolfgang Berger liest dir ALK schon in breitem Bayerisch vor – hier erzählt er, wie Winnetou und Old Shatterhand Blutsbrüder werden, auf 90 Minuten eingedampft und komplett auf Bayerisch. Dieselbe Mundart-Komik, nur diesmal mit Apachen statt Alkohol.",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Abenteuer",
+    "Alltag"
+   ],
+   "anlass": [
+    "beim Bügeln"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "8726162717",
+  "audible_url": "https://www.audible.de/pd/Winnetou-I-auf-Bayrisch-Hoerbuch/3780208709",
+  "regal": "lieblingsautor",
+  "aufgenommen_am": "2026-12-23"
+ },
+ {
+  "id": "r-B0D98C9BR6",
+  "asin": "B0D98C9BR6",
+  "titel": "Heimatabend Deluxe",
+  "autor": "Paul Panzer",
+  "sprecher": "Paul Panzer",
+  "begruendung": "Bevor Panzer mit seinen Telefonstreichen Radio-Legende wurde, stand er für dieses Solo-Programm auf der Bühne – nach „Alles auf Anfang!“ und „Midlife Crisis“ schließt sich hier eine Lücke in deiner Panzer-Sammlung.",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Alltag"
+   ],
+   "anlass": [],
+   "form": "Bühnenprogramm"
+  },
+  "aehnlich_wie": "B0B1ZT4BW9",
+  "audible_url": "https://www.audible.de/pd/Heimatabend-Deluxe-Hoerbuch/B0D98C9BR6",
+  "regal": "lieblingsautor",
+  "aufgenommen_am": "2026-12-23"
+ },
+ {
+  "id": "r-B0FC2BVR14",
+  "asin": "B0FC2BVR14",
+  "titel": "Miss Merkel: Mord unterm Weihnachtsbaum",
+  "autor": "David Safier",
+  "sprecher": "Nana Spier",
+  "begruendung": "Wenn dir der schwarze Humor von „Tod unter Gurken“ gefällt, ist das hier dein nächster Fall: eine pensionierte Kanzlerin ermittelt im Weihnachtschaos, als ein toter Weihnachtsmann im Kamin landet. Jeder Fall steht für sich, du brauchst die vorigen Bände nicht zu kennen – und passend zur Jahreszeit.",
+  "tags": {
+   "genres": [
+    "Krimi",
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig",
+    "spannend"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Krimi-Fälle",
+    "Politik"
+   ],
+   "anlass": [
+    "zum Einschlafen"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B06XCFQJ2B",
+  "audible_url": "https://www.audible.de/pd/Miss-Merkel-Mord-unterm-Weihnachtsbaum-Hoerbuch/B0FC2BVR14",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-23"
+ },
+ {
+  "id": "r-B0C1GJ23XJ",
+  "asin": "B0C1GJ23XJ",
+  "titel": "Elternabend",
+  "autor": "Sebastian Fitzek",
+  "sprecher": "Simon Jäger",
+  "begruendung": "Fitzek mal nicht als Thriller-Autor, sondern als Komödienschreiber – nach „Nicht einschlafen“ und „Passagier 23“ zeigt er hier seine komische Seite, im Stil seines Bestsellers „Der erste letzte Tag“.",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Familie",
+    "Alltag"
+   ],
+   "anlass": [],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B00IHVY9PG",
+  "audible_url": "https://www.audible.de/pd/Elternabend-Hoerbuch/B0C1GJ23XJ",
+  "regal": "lieblingsautor",
+  "aufgenommen_am": "2026-12-23"
+ },
+ {
+  "id": "r-3960927371",
+  "asin": "3960927371",
+  "titel": "Warren Buffett: Das Leben ist wie ein Schneeball",
+  "autor": "Alice Schroeder",
+  "sprecher": "Markus Böker",
+  "begruendung": "Nach Isaacsons Blick auf Musk hier das Gegenstück beim großen Value-Investor: Schroeder saß jahrelang mit Buffett zusammen und zeichnet nach, wie aus einem Jungen mit Zeitungsjob der erfolgreichste Investor der Welt wurde – ausführlich, nah dran, mit demselben Blick fürs Innenleben wie bei deinen anderen Unternehmer-Biografien.",
+  "tags": {
+   "genres": [
+    "Biografie",
+    "Sachbuch"
+   ],
+   "stimmung": [
+    "spannend"
+   ],
+   "laenge": "episch",
+   "themen": [
+    "Wirtschaft",
+    "Gesellschaft"
+   ],
+   "anlass": [
+    "lange Reise",
+    "fürs Auto"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B017K8W5PM",
+  "audible_url": "https://www.audible.de/pd/Warren-Buffett-Hoerbuch/3960927371",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-23"
  }
 ]
