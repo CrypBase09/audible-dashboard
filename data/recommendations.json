@@ -2789,150 +2789,6 @@
   "aufgenommen_am": "2026-11-20"
  },
  {
-  "id": "r-B00IKNKXPG",
-  "asin": "B00IKNKXPG",
-  "titel": "Der Hund der Baskervilles",
-  "autor": "Arthur Conan Doyle",
-  "sprecher": "Gerhard Garbers, Peter Jordan, Kai Magnus Sting, Johanna Gastdorf, Jochen Striebeck, Frank Trunz, Simon T. Roden",
-  "begruendung": "Pastewka inszeniert, Kai Magnus Sting spricht mit – dieselbe Krimi-Hörspiel-Schmiede wie dein „Tod unter Gurken“, nur mit echtem Sherlock-Holmes-Stoff.",
-  "tags": {
-   "genres": [
-    "Krimi"
-   ],
-   "stimmung": [
-    "spannend"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Krimi-Fälle"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Hörspiel"
-  },
-  "aehnlich_wie": "B06XCFQJ2B",
-  "audible_url": "https://www.audible.de/pd/B00IKNKXPG",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-26"
- },
- {
-  "id": "r-B076BMKTVZ",
-  "asin": "B076BMKTVZ",
-  "titel": "Sherlock Holmes und das Geheimnis des weißen Bandes",
-  "autor": "Anthony Horowitz",
-  "sprecher": "Frank Röth, Gerhard Garbers, Rainer Bock, Christoph Maria Herbst, Walter Sittler, Katja Bürkle",
-  "begruendung": "Noch ein Pastewka-Krimi-Hörspiel aus derselben Reihe wie die Baskervilles – klassischer Sherlock-Holmes-Stoff mit Starbesetzung.",
-  "tags": {
-   "genres": [
-    "Krimi"
-   ],
-   "stimmung": [
-    "spannend"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Krimi-Fälle"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Hörspiel"
-  },
-  "aehnlich_wie": "B00IKNKXPG",
-  "audible_url": "https://www.audible.de/pd/B076BMKTVZ",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-26"
- },
- {
-  "id": "r-B004V5PDM0",
-  "asin": "B004V5PDM0",
-  "titel": "A40",
-  "autor": "Frank Goosen",
-  "sprecher": "Frank Goosen",
-  "begruendung": "Frank Goosens neues Live-Programm über die A40 und das Ruhrgebiet – passt zu eurem Ruhrpott-Humor von Kai Magnus Sting und Jochen Malmsheimer.",
-  "tags": {
-   "genres": [
-    "Comedy"
-   ],
-   "stimmung": [
-    "witzig"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Ruhrpott",
-    "Alltag"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Bühnenprogramm"
-  },
-  "aehnlich_wie": "3844539832",
-  "audible_url": "https://www.audible.de/pd/B004V5PDM0",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-26"
- },
- {
-  "id": "r-B004V5V1US",
-  "asin": "B004V5V1US",
-  "titel": "Leichenpuzzle",
-  "autor": "Kai Magnus Sting",
-  "sprecher": "Henning Venske, Traugott Buhre, Jochen Malmsheimer",
-  "begruendung": "Wieder ein Krimi-Hörspiel von Kai Magnus Sting mit Jochen Malmsheimer im Ensemble – schwarzer Humor und vertraute Stimmen wie bei „Tod unter Gurken“.",
-  "tags": {
-   "genres": [
-    "Krimi"
-   ],
-   "stimmung": [
-    "witzig",
-    "spannend"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Krimi-Fälle"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Hörspiel"
-  },
-  "aehnlich_wie": "B06XCFQJ2B",
-  "audible_url": "https://www.audible.de/pd/Leichenpuzzle-Hoerbuch/B004V5V1US",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-26"
- },
- {
-  "id": "r-B00OME8FE8",
-  "asin": "B00OME8FE8",
-  "titel": "Bastian Pastewka und Komplizen in \"Paul Temple und der Fall Gregory\"",
-  "autor": "Francis Durbridge",
-  "sprecher": "Bastian Pastewka, Janina Sachau, Kai Magnus Sting, Alexis Kara, Inga Busch",
-  "begruendung": "Kai Magnus Sting, den du aus „Tod unter Gurken“ kennst, spielt hier an Pastewkas Seite in einem wiederbelebten Radio-Krimi-Klassiker von 1949 – Krimi-Spaß mit Augenzwinkern.",
-  "tags": {
-   "genres": [
-    "Krimi",
-    "Hörspiel"
-   ],
-   "stimmung": [
-    "spannend",
-    "witzig"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Krimi-Fälle"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Hörspiel"
-  },
-  "aehnlich_wie": "B06XCFQJ2B",
-  "audible_url": "https://www.audible.de/pd/B00OME8FE8",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-26"
- },
- {
   "id": "r-B004JVIGWK",
   "asin": "B004JVIGWK",
   "titel": "Bibi hat Geburtstag",
@@ -7094,5 +6950,148 @@
   "audible_url": "https://www.audible.de/pd/B075MFBN23",
   "regal": "geschmacks-match",
   "aufgenommen_am": "2026-12-24"
+ },
+ {
+  "id": "r-B071YGZXV9",
+  "asin": "B071YGZXV9",
+  "titel": "Weltretten für Anfänger",
+  "autor": "Arto Paasilinna",
+  "sprecher": "Jürgen von der Lippe",
+  "begruendung": "Noch ein Paasilinna-Abenteuer in von der Lippes Stimme: Ein Finne bricht im Alleingang auf, um einen politischen Gefangenen in Mittelamerika zu befreien – und strandet erstmal in Moskau. Derselbe schwarze Humor wie in „Im Jenseits ist die Hölle los\".",
+  "tags": {
+   "genres": [
+    "Belletristik"
+   ],
+   "stimmung": [
+    "witzig"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Gesellschaft",
+    "Reisen"
+   ],
+   "anlass": [
+    "lange Reise"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "3838792122",
+  "audible_url": "https://www.audible.de/pd/B071YGZXV9",
+  "regal": "lieblingsautor",
+  "aufgenommen_am": "2026-12-25"
+ },
+ {
+  "id": "r-B075TB4RDK",
+  "asin": "B075TB4RDK",
+  "titel": "Zehn zärtliche Kratzbürsten",
+  "autor": "Arto Paasilinna",
+  "sprecher": "Jürgen von der Lippe",
+  "begruendung": "Geschäftsführer Rämekorpi feiert seinen Sechzigsten, und die Geschenke laufen komplett aus dem Ruder – Paasilinna-Satire pur, wieder von von der Lippe gelesen, genau wie „Der wunderbare Massenselbstmord\".",
+  "tags": {
+   "genres": [
+    "Belletristik"
+   ],
+   "stimmung": [
+    "witzig"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Gesellschaft",
+    "Alltag"
+   ],
+   "anlass": [
+    "lange Reise"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B00AYE5RZK",
+  "audible_url": "https://www.audible.de/pd/B075TB4RDK",
+  "regal": "lieblingsautor",
+  "aufgenommen_am": "2026-12-25"
+ },
+ {
+  "id": "r-B0G1V4R9K8",
+  "asin": "B0G1V4R9K8",
+  "titel": "Stromberg – Filmhörspiel",
+  "autor": "Ralf Husmann",
+  "sprecher": "Christoph Maria Herbst",
+  "begruendung": "Das Hörspiel zum Kinofilm, erzählt von Christoph Maria Herbst – denselben trockenen Büro-Zynismus kennst du schon aus seiner Rolle in „Tod unter Gurken\".",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Alltag",
+    "Gesellschaft"
+   ],
+   "anlass": [],
+   "form": "Hörspiel"
+  },
+  "aehnlich_wie": "B06XCFQJ2B",
+  "audible_url": "https://www.audible.de/pd/B0G1V4R9K8",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-25"
+ },
+ {
+  "id": "r-B004JVEYCG",
+  "asin": "B004JVEYCG",
+  "titel": "Bibi als Prinzessin",
+  "autor": "Elfie Donnelly",
+  "sprecher": "Susanna Bonaséwicz, Hallgard Bruckhaus, Joachim Nottke",
+  "begruendung": "Bibi und Moni verzaubern sich in eine frühere Zeit zurück – eine weitere Folge direkt im Anschluss an deinen Bibi-Einstieg.",
+  "tags": {
+   "genres": [
+    "Kinder"
+   ],
+   "stimmung": [
+    "witzig",
+    "herzerwärmend"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Abenteuer"
+   ],
+   "anlass": [
+    "mit den Kindern"
+   ],
+   "form": "Hörspiel"
+  },
+  "aehnlich_wie": "B004JVIFYE",
+  "audible_url": "https://www.audible.de/pd/B004JVEYCG",
+  "regal": "serien-fortsetzung",
+  "aufgenommen_am": "2026-12-25"
+ },
+ {
+  "id": "r-B09T3523ZP",
+  "asin": "B09T3523ZP",
+  "titel": "Black Hole",
+  "autor": "Marc Elsberg",
+  "sprecher": "Dietmar Wunder",
+  "begruendung": "Marc Elsberg und Dietmar Wunder im Duo, das du schon von „Der Fall des Präsidenten\" kennst – wieder ein Thriller um eine Gesellschaft, die von ihrer eigenen Technik überholt wird.",
+  "tags": {
+   "genres": [
+    "Thriller"
+   ],
+   "stimmung": [
+    "spannend"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Wissenschaft",
+    "Gesellschaft"
+   ],
+   "anlass": [
+    "fürs Auto"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "3837154653",
+  "audible_url": "https://www.audible.de/pd/B09T3523ZP",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-25"
  }
 ]
