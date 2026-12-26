@@ -2876,65 +2876,6 @@
   "aufgenommen_am": "2026-11-27"
  },
  {
-  "id": "r-B0BBHV25B1",
-  "asin": "B0BBHV25B1",
-  "titel": "Bumm!",
-  "autor": "Horst Evers",
-  "sprecher": "Horst Evers",
-  "begruendung": "Evers' erste Kriminalgeschichten – derselbe schrullige Alltagsblick wie beim „kategorischen Imperativ“, nur diesmal mit einem Fall als rotem Faden.",
-  "tags": {
-   "genres": [
-    "Comedy",
-    "Krimi"
-   ],
-   "stimmung": [
-    "witzig"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Alltag",
-    "Krimi-Fälle"
-   ],
-   "anlass": [
-    "beim Bügeln"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B01N4K24ZB",
-  "audible_url": "https://www.audible.de/pd/B0BBHV25B1",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-27"
- },
- {
-  "id": "r-B00HD8B3F8",
-  "asin": "B00HD8B3F8",
-  "titel": "Der König von Berlin",
-  "autor": "Horst Evers",
-  "sprecher": "Horst Evers",
-  "begruendung": "Evers erzählt von seiner Wahlheimat Berlin – dieselbe Mischung aus Alltagsphilosophie und Selbstironie, nur mit mehr Lokalkolorit.",
-  "tags": {
-   "genres": [
-    "Comedy"
-   ],
-   "stimmung": [
-    "witzig"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Alltag",
-    "Gesellschaft"
-   ],
-   "anlass": [
-    "beim Bügeln"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B01N4K24ZB",
-  "audible_url": "https://www.audible.de/pd/B00HD8B3F8",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-11-27"
- },
- {
   "id": "r-B076CG4RZJ",
   "asin": "B076CG4RZJ",
   "titel": "Ghostsitter: Die komplette 1. Staffel",
@@ -7093,5 +7034,285 @@
   "audible_url": "https://www.audible.de/pd/B09T3523ZP",
   "regal": "geschmacks-match",
   "aufgenommen_am": "2026-12-25"
+ },
+ {
+  "id": "r-B0CG5SW3JT",
+  "asin": "B0CG5SW3JT",
+  "titel": "Mrs Potts' Mordclub und der tote Bräutigam",
+  "autor": "Robert Thorogood",
+  "sprecher": "Christine Prayon",
+  "begruendung": "Band 2 von Mrs Potts' Mordclub – schließt die Lücke zwischen dem schon empfohlenen Auftakt „und der tote Nachbar\" und dem später erschienenen „unter Verdacht\".",
+  "tags": {
+   "genres": [
+    "Krimi"
+   ],
+   "stimmung": [
+    "charmant",
+    "humorvoll",
+    "spannend"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Krimi-Fälle",
+    "Gesellschaft"
+   ],
+   "anlass": [
+    "fürs Auto"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B09NPTPMBN",
+  "audible_url": "https://www.audible.de/pd/B0CG5SW3JT",
+  "regal": "serien-fortsetzung",
+  "aufgenommen_am": "2026-12-26"
+ },
+ {
+  "id": "r-B0DCK23F3C",
+  "asin": "B0DCK23F3C",
+  "titel": "Mrs Potts' Mordclub und der tote Bürgermeister",
+  "autor": "Robert Thorogood",
+  "sprecher": "Christine Prayon",
+  "begruendung": "Band 3 der Cosy-Crime-Reihe – schließt die Lücke weiter, direkt nach „und der tote Bräutigam\".",
+  "tags": {
+   "genres": [
+    "Krimi"
+   ],
+   "stimmung": [
+    "charmant",
+    "humorvoll",
+    "spannend"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Krimi-Fälle",
+    "Gesellschaft"
+   ],
+   "anlass": [
+    "fürs Auto"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B0CG5SW3JT",
+  "audible_url": "https://www.audible.de/pd/B0DCK23F3C",
+  "regal": "serien-fortsetzung",
+  "aufgenommen_am": "2026-12-26"
+ },
+ {
+  "id": "r-B0FJXTFSF2",
+  "asin": "B0FJXTFSF2",
+  "titel": "Mrs Potts' Mordclub und der Tote in der Themse",
+  "autor": "Robert Thorogood",
+  "sprecher": "Christine Prayon",
+  "begruendung": "Band 4 – der letzte fehlende Band vor dem schon empfohlenen Serienfinale „unter Verdacht\".",
+  "tags": {
+   "genres": [
+    "Krimi"
+   ],
+   "stimmung": [
+    "charmant",
+    "humorvoll",
+    "spannend"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Krimi-Fälle",
+    "Gesellschaft"
+   ],
+   "anlass": [
+    "fürs Auto"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B0DCK23F3C",
+  "audible_url": "https://www.audible.de/pd/B0FJXTFSF2",
+  "regal": "serien-fortsetzung",
+  "aufgenommen_am": "2026-12-26"
+ },
+ {
+  "id": "r-3844928219",
+  "asin": "3844928219",
+  "titel": "Pfoten vom Tisch! Meine Katzen, andere Katzen und ich",
+  "autor": "Hape Kerkeling",
+  "sprecher": "Hape Kerkeling",
+  "begruendung": "Hape Kerkeling, dessen „Gebt mir etwas Zeit\" schon im Regal steht, erzählt hier liebevoll-humorvoll von seiner lebenslangen Katzenliebe.",
+  "tags": {
+   "genres": [
+    "Sachbuch",
+    "Comedy"
+   ],
+   "stimmung": [
+    "liebevoll",
+    "humorvoll",
+    "persönlich"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Tiere",
+    "Alltag"
+   ],
+   "anlass": [
+    "beim Bügeln"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B0D9JWWYVX",
+  "audible_url": "https://www.audible.de/pd/3844928219",
+  "regal": "lieblingsautor",
+  "aufgenommen_am": "2026-12-26"
+ },
+ {
+  "id": "r-B09CZC6BMH",
+  "asin": "B09CZC6BMH",
+  "titel": "Ankommen",
+  "autor": "Bülent Ceylan",
+  "sprecher": "Bülent Ceylan",
+  "begruendung": "Bülent Ceylan erzählt erstmals ganz persönlich von Kindheit, Herkunft und Familie – ähnlich warmherzig-ehrlich wie André Herrmanns Familien-Comedy „Schön war's, aber nicht nochmal\", nur als eigene Lebensgeschichte.",
+  "tags": {
+   "genres": [
+    "Comedy",
+    "Biografie"
+   ],
+   "stimmung": [
+    "persönlich",
+    "ehrlich",
+    "warmherzig"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Alltag",
+    "Familie"
+   ],
+   "anlass": [],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B0CVQSHGCJ",
+  "audible_url": "https://www.audible.de/pd/B09CZC6BMH",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-26"
+ },
+ {
+  "id": "r-B0CGF7BBL8",
+  "asin": "B0CGF7BBL8",
+  "titel": "Was reg ich mich auf?! Ein Boomer holt aus",
+  "autor": "Urban Priol",
+  "sprecher": "Urban Priol",
+  "begruendung": "Urban Priol rechnet bissig-scharfzüngig mit dem Alltag ab – dieselbe politsatirische Kabarett-Schiene, die mit Dieter Nuhrs „Nuhr auf Tour\" im Regal schon gut ankommt.",
+  "tags": {
+   "genres": [
+    "Kabarett",
+    "Politsatire"
+   ],
+   "stimmung": [
+    "bissig",
+    "scharfzüngig",
+    "humorvoll"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Gesellschaft",
+    "Politik"
+   ],
+   "anlass": [],
+   "form": "Bühnenprogramm"
+  },
+  "aehnlich_wie": "B0CMQWBR43",
+  "audible_url": "https://www.audible.de/pd/B0CGF7BBL8",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-26"
+ },
+ {
+  "id": "r-B0HQDLFCJ6",
+  "asin": "B0HQDLFCJ6",
+  "titel": "Weimar: Glanz und Grauen der deutschen Geschichte",
+  "autor": "Katja Hoyer",
+  "sprecher": "Frank Arnold",
+  "begruendung": "SPIEGEL-Bestseller Nr. 1: Katja Hoyer erzählt die Weimarer Republik über die Menschen, die sie erlebten – dieselbe kluge Mischung aus großer Geschichte und persönlichen Schicksalen wie Michelle Obamas „BECOMING\".",
+  "tags": {
+   "genres": [
+    "Sachbuch",
+    "Biografie"
+   ],
+   "stimmung": [
+    "klug",
+    "nachdenklich",
+    "informativ"
+   ],
+   "laenge": "episch",
+   "themen": [
+    "Geschichte",
+    "Politik"
+   ],
+   "anlass": [
+    "lange Reise"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "3844531211",
+  "audible_url": "https://www.audible.de/pd/B0HQDLFCJ6",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-26"
+ },
+ {
+  "id": "r-B0HSW5DT3Q",
+  "asin": "B0HSW5DT3Q",
+  "titel": "Geheimnisse: Erinnerungen eines Reporters",
+  "autor": "Bob Woodward",
+  "sprecher": "Olaf Pessler",
+  "begruendung": "Bob Woodwards Erinnerungen an fünf Jahrzehnte als Reporter, von Watergate bis Trump – passt zu Barack Obamas Washington-Insiderblick in „Ein verheißenes Land\".",
+  "tags": {
+   "genres": [
+    "Biografie",
+    "Sachbuch"
+   ],
+   "stimmung": [
+    "klug",
+    "sachlich",
+    "spannend"
+   ],
+   "laenge": "episch",
+   "themen": [
+    "Politik",
+    "Gesellschaft"
+   ],
+   "anlass": [
+    "lange Reise"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "3844542078",
+  "audible_url": "https://www.audible.de/pd/B0HSW5DT3Q",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-26"
+ },
+ {
+  "id": "r-B0CQR7V6HJ",
+  "asin": "B0CQR7V6HJ",
+  "titel": "Achtsam morden durch bewusste Ernährung",
+  "autor": "Karsten Dusse",
+  "sprecher": "Karsten Dusse",
+  "begruendung": "Band 5 der Krimi-Komödie um den achtsamen Anwalt-Killer Björn Diemel – dieselbe Mischung aus Mord und Humor wie bei „Tod unter Gurken\".",
+  "tags": {
+   "genres": [
+    "Krimi",
+    "Comedy"
+   ],
+   "stimmung": [
+    "absurd-komisch",
+    "schräg"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Alltag",
+    "Krimi-Fälle"
+   ],
+   "anlass": [
+    "fürs Auto"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B06XCFQJ2B",
+  "audible_url": "https://www.audible.de/pd/B0CQR7V6HJ",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-26"
  }
 ]
