@@ -2932,125 +2932,6 @@
   "aufgenommen_am": "2026-11-30"
  },
  {
-  "id": "r-B09VTNRBDY",
-  "asin": "B09VTNRBDY",
-  "titel": "Quatsch Comedy Club - der Podcast: Staffel 1",
-  "autor": "Quatsch Comedy Club",
-  "sprecher": "Helene Bockhorst, Christian Schulte-Loh",
-  "begruendung": "Mit „Sag niemals Nietzsche\" hast du schon mal ein Original-Podcast-Format gehört – hier plaudern Helene Bockhorst und Christian Schulte-Loh backstage im Quatsch Comedy Club über denselben Comedy-Kosmos, den du sonst als Lesung und Bühnenprogramm hörst.",
-  "tags": {
-   "genres": [
-    "Comedy"
-   ],
-   "stimmung": [
-    "witzig",
-    "charmant"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Alltag"
-   ],
-   "anlass": [
-    "beim Bügeln",
-    "fürs Auto"
-   ],
-   "form": "Podcast"
-  },
-  "aehnlich_wie": "B08LRHS8P4",
-  "audible_url": "https://www.audible.de/pd/B09VTNRBDY",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-12-01"
- },
- {
-  "id": "r-B0BCQTJWF7",
-  "asin": "B0BCQTJWF7",
-  "titel": "Quatsch Comedy Club - der Podcast: Staffel 2",
-  "autor": "Quatsch Comedy Club",
-  "sprecher": "Helene Bockhorst, Christian Schulte-Loh",
-  "begruendung": "Direkte Fortsetzung von Staffel 1 – nochmal acht Stunden Backstage-Gequatsche mit neuen Gästen aus der Quatsch-Comedy-Club-Szene.",
-  "tags": {
-   "genres": [
-    "Comedy"
-   ],
-   "stimmung": [
-    "witzig",
-    "charmant"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Alltag"
-   ],
-   "anlass": [
-    "beim Bügeln",
-    "fürs Auto"
-   ],
-   "form": "Podcast"
-  },
-  "aehnlich_wie": "B09VTNRBDY",
-  "audible_url": "https://www.audible.de/pd/B0BCQTJWF7",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-12-01"
- },
- {
-  "id": "r-B08FHYM9GD",
-  "asin": "B08FHYM9GD",
-  "titel": "Meine erste Million - der Capital-Podcast: Staffel 1",
-  "autor": "Capital, Ronja von Rönne",
-  "sprecher": "Ronja von Rönne",
-  "begruendung": "Ronja von Rönne lässt sich von Reichen erzählen, wie ihr erstes Vermögen entstand – dieselbe Mischung aus Erfolgsgeschichte und Persönlichkeit, die dich an Zlatans „Adrenalin\" gepackt hat, nur im Podcast-Interviewformat.",
-  "tags": {
-   "genres": [
-    "Wirtschaft"
-   ],
-   "stimmung": [
-    "klug",
-    "nachdenklich"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Wirtschaft"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Podcast"
-  },
-  "aehnlich_wie": "B09VPYXHRC",
-  "audible_url": "https://www.audible.de/pd/B08FHYM9GD",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-12-01"
- },
- {
-  "id": "r-B09VXQFZ33",
-  "asin": "B09VXQFZ33",
-  "titel": "brand eins - Das Gespräch: Staffel 3",
-  "autor": "brand eins",
-  "sprecher": "Jörg Thadeusz",
-  "begruendung": "Jörg Thadeusz führt 24 Stunden Gespräche mit Unternehmerinnen und Unternehmern über Erfolg und Scheitern – dieselbe Wirtschaftsneugier wie bei Obamas „Ein verheißenes Land\", diesmal als Original-Podcast.",
-  "tags": {
-   "genres": [
-    "Wirtschaft"
-   ],
-   "stimmung": [
-    "klug",
-    "nachdenklich"
-   ],
-   "laenge": "episch",
-   "themen": [
-    "Wirtschaft"
-   ],
-   "anlass": [
-    "fürs Auto",
-    "lange Reise"
-   ],
-   "form": "Podcast"
-  },
-  "aehnlich_wie": "3844542078",
-  "audible_url": "https://www.audible.de/pd/B09VXQFZ33",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-12-01"
- },
- {
   "id": "r-B01FXN6YYE",
   "asin": "B01FXN6YYE",
   "titel": "Vinum Mysterium",
@@ -7198,7 +7079,8 @@
    ],
    "laenge": "mittel",
    "themen": [
-    "Reisen"
+    "Reisen",
+    "Alltag"
    ],
    "anlass": [
     "lange Reise"
@@ -7209,5 +7091,144 @@
   "audible_url": "https://www.audible.de/pd/3844925651",
   "regal": "geschmacks-match",
   "aufgenommen_am": "2026-12-29"
+ },
+ {
+  "id": "r-B07PMCNG49",
+  "asin": "B07PMCNG49",
+  "titel": "Brett für die Welt",
+  "autor": "Titus Dittmann",
+  "sprecher": "Andreas Gregori, Titus Dittmann",
+  "begruendung": "Skateboard-Legende statt Fußball: Titus Dittmann erzählt, wie er aus einer Jugendbewegung ein Welt-Business machte – ebenso kämpferisch-selbstironisch wie Schwarzeneggers „Total Recall“.",
+  "tags": {
+   "genres": [
+    "Biografie"
+   ],
+   "stimmung": [
+    "inspirierend",
+    "mutmachend"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Sport"
+   ],
+   "anlass": [],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B09VPYXHRC",
+  "audible_url": "https://www.audible.de/pd/B07PMCNG49",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-30"
+ },
+ {
+  "id": "r-396246798X",
+  "asin": "396246798X",
+  "titel": "Lebenslauf - Kein Wettkampf",
+  "autor": "Lutz Balschuweit",
+  "sprecher": "Carsten Stopka, Lutz Balschuweit, Bulbul Hussain, Anne Dierks",
+  "begruendung": "Nach Murakamis Lauf-Memoiren noch einer, der übers Laufen sein Leben umkrempelte – von der Couch zum täglichen Halbmarathon.",
+  "tags": {
+   "genres": [
+    "Sachbuch",
+    "Biografie"
+   ],
+   "stimmung": [
+    "motivierend",
+    "ehrlich"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Sport",
+    "Alltag"
+   ],
+   "anlass": [],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "3844925643",
+  "audible_url": "https://www.audible.de/pd/396246798X",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-30"
+ },
+ {
+  "id": "r-B07L14LH3F",
+  "asin": "B07L14LH3F",
+  "titel": "Nur der Himmel ist höher",
+  "autor": "Helga Hengge",
+  "sprecher": "Helga Hengge",
+  "begruendung": "Für alle, die an „Adrenalin“ die pure Risikobereitschaft mochten: Helga Hengges eigene Everest-Geschichte, von ihr selbst erzählt.",
+  "tags": {
+   "genres": [
+    "Biografie"
+   ],
+   "stimmung": [
+    "mitreißend",
+    "nachdenklich"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Sport",
+    "Abenteuer"
+   ],
+   "anlass": [
+    "lange Reise"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B09VPYXHRC",
+  "audible_url": "https://www.audible.de/pd/B07L14LH3F",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-30"
+ },
+ {
+  "id": "r-B00U2I24D6",
+  "asin": "B00U2I24D6",
+  "titel": "Bastian Schweinsteiger",
+  "autor": "Alexander Kords",
+  "sprecher": "Christian Jungwirth",
+  "begruendung": "Die Fußball-Biografien-Reihe geht weiter – nach Hoeneß und Klose jetzt der Weltmeister-Mittelfeldmotor Bastian Schweinsteiger.",
+  "tags": {
+   "genres": [
+    "Biografie"
+   ],
+   "stimmung": [
+    "spannend"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Sport"
+   ],
+   "anlass": [],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "3864846021",
+  "audible_url": "https://www.audible.de/pd/B00U2I24D6",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-30"
+ },
+ {
+  "id": "r-B07KZQQX5Z",
+  "asin": "B07KZQQX5Z",
+  "titel": "Löw",
+  "autor": "Mathias Schneider",
+  "sprecher": "Achim Buch",
+  "begruendung": "Die Trainer-Seite der Fußball-Welt, passend zu Hoeneß & Co.: Jogi Löw, erzählt von seinem Biografen Mathias Schneider.",
+  "tags": {
+   "genres": [
+    "Biografie"
+   ],
+   "stimmung": [
+    "spannend",
+    "nachdenklich"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Sport"
+   ],
+   "anlass": [],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "3745312015",
+  "audible_url": "https://www.audible.de/pd/B07KZQQX5Z",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-30"
  }
 ]
