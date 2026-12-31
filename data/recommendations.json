@@ -3080,127 +3080,6 @@
   "aufgenommen_am": "2026-12-02"
  },
  {
-  "id": "r-B019N21BWQ",
-  "asin": "B019N21BWQ",
-  "titel": "Der Adolf in mir",
-  "autor": "Serdar Somuncu",
-  "sprecher": "Serdar Somuncu",
-  "begruendung": "Scharfe Politsatire in der Tradition von „Nuhr auf Tour\": 20 Jahre nach seiner Mein-Kampf-Lesereise zieht Somuncu bissig Bilanz über Deutschland, Rassismus und sich selbst.",
-  "tags": {
-   "genres": [
-    "Kabarett",
-    "Politsatire"
-   ],
-   "stimmung": [
-    "scharf",
-    "provokant"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Politik",
-    "Gesellschaft"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Bühnenprogramm"
-  },
-  "aehnlich_wie": "B0CMQWBR43",
-  "audible_url": "https://www.audible.de/pd/B019N21BWQ",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-12-02"
- },
- {
-  "id": "r-3844531211",
-  "asin": "3844531211",
-  "titel": "BECOMING",
-  "autor": "Michelle Obama",
-  "sprecher": "Katrin Fröhlich",
-  "begruendung": "Michelle Obamas Memoiren, thematisch direkt neben Baracks „Ein verheißenes Land\" – diesmal ihre Perspektive auf Chicago, Karriere und das Weiße Haus.",
-  "tags": {
-   "genres": [
-    "Biografie"
-   ],
-   "stimmung": [
-    "inspirierend",
-    "persönlich"
-   ],
-   "laenge": "episch",
-   "themen": [
-    "Gesellschaft",
-    "Politik"
-   ],
-   "anlass": [
-    "lange Reise"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "3844542078",
-  "audible_url": "https://www.audible.de/pd/3844531211",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-12-02"
- },
- {
-  "id": "r-3954717441",
-  "asin": "3954717441",
-  "titel": "Total Recall",
-  "autor": "Arnold Schwarzenegger",
-  "sprecher": "Sebastian Pappenberger",
-  "begruendung": "Vom Bodybuilding-Weltstar zum Gouverneur von Kalifornien – eine ebenso kämpferische wie selbstironische Lebensgeschichte, passend zu deinem Interesse an Unternehmer- und Sportlerbiografien wie bei „Adrenalin\".",
-  "tags": {
-   "genres": [
-    "Biografie"
-   ],
-   "stimmung": [
-    "motivierend",
-    "ehrlich"
-   ],
-   "laenge": "episch",
-   "themen": [
-    "Sport",
-    "Gesellschaft"
-   ],
-   "anlass": [
-    "lange Reise"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B09VPYXHRC",
-  "audible_url": "https://www.audible.de/pd/3954717441",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-12-02"
- },
- {
-  "id": "r-B0B1QLKNRH",
-  "asin": "B0B1QLKNRH",
-  "titel": "Und jetzt ist Papa dran!",
-  "autor": "Chris Tall",
-  "sprecher": "Chris Tall",
-  "begruendung": "Chris Talls Solo-Programm über frischgebackene Vaterschaft – jung, laut und alltagsnah, ein frisches Gegenstück zu den etablierten Namen in deinem Comedy-Regal.",
-  "tags": {
-   "genres": [
-    "Comedy"
-   ],
-   "stimmung": [
-    "witzig",
-    "charmant"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Familie",
-    "Alltag"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Bühnenprogramm"
-  },
-  "aehnlich_wie": "B0B1QKNFH2",
-  "audible_url": "https://www.audible.de/pd/B0B1QLKNRH",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-12-02"
- },
- {
   "id": "r-B0CFFWDZNQ",
   "asin": "B0CFFWDZNQ",
   "titel": "Zeit für Rebellen",
@@ -7230,5 +7109,120 @@
   "audible_url": "https://www.audible.de/pd/B07KZQQX5Z",
   "regal": "geschmacks-match",
   "aufgenommen_am": "2026-12-30"
+ },
+ {
+  "id": "r-B0D5HLFMB4",
+  "asin": "B0D5HLFMB4",
+  "titel": "Die besten Comedians Deutschlands",
+  "autor": "Torsten Sträter, Bastian Bielendorfer, Johann König u. a.",
+  "sprecher": "Torsten Sträter, Chris Tall, Bastian Bielendorfer, Johann König, Paul Panzer u. a.",
+  "begruendung": "Live-Mitschnitte von gleich drei deiner Lieblingskomiker – Sträter, Bielendorfer und König – in einer Gala, dazu neue Stimmen wie Chris Tall und Luke Mockridge.",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Alltag"
+   ],
+   "anlass": [
+    "fürs Auto"
+   ],
+   "form": "Bühnenprogramm"
+  },
+  "aehnlich_wie": "B0C9J36Q3Y",
+  "audible_url": "https://www.audible.de/pd/Die-besten-Comedians-Deutschlands-Hoerbuch/B0D5HLFMB4",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-31"
+ },
+ {
+  "id": "r-B08P52LTFJ",
+  "asin": "B08P52LTFJ",
+  "titel": "CUMEDY",
+  "autor": "Ines Anioli",
+  "sprecher": "Ines Anioli",
+  "begruendung": "Anioli erzählt vom Aufwachsen im Ruhrpott bis zu Feminismus und Selbstbild, ehrlich und frech – derselbe bodenständige Ruhrpott-Witz wie bei Kai Magnus Sting.",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "frech"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Ruhrpott",
+    "Alltag"
+   ],
+   "anlass": [],
+   "form": "Bühnenprogramm"
+  },
+  "aehnlich_wie": "3844539832",
+  "audible_url": "https://www.audible.de/pd/CUMEDY-Hoerbuch/B08P52LTFJ",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-31"
+ },
+ {
+  "id": "r-B0H6MRPBZ1",
+  "asin": "B0H6MRPBZ1",
+  "titel": "Funkenschwestern: Wie Feminismus alles besser macht",
+  "autor": "Barbara Blaha",
+  "sprecher": "Barbara Blaha",
+  "begruendung": "Blahas ausverkauftes Bühnenprogramm verbindet Wirtschaftszahlen mit Pointen – unterhaltsam wie deine Kabarett-Abende, nur mit Lohnlücke und Teilzeitfalle als Stoff.",
+  "tags": {
+   "genres": [
+    "Kabarett",
+    "Wirtschaft"
+   ],
+   "stimmung": [
+    "klug"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Wirtschaft",
+    "Gesellschaft"
+   ],
+   "anlass": [
+    "beim Bügeln"
+   ],
+   "form": "Bühnenprogramm"
+  },
+  "aehnlich_wie": null,
+  "audible_url": "https://www.audible.de/pd/Funkenschwestern-Hoerbuch/B0H6MRPBZ1",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-31"
+ },
+ {
+  "id": "r-B092MBMYL5",
+  "asin": "B092MBMYL5",
+  "titel": "Startup.mord",
+  "autor": "Tobias Kollmann",
+  "sprecher": "Maximilian Arland",
+  "begruendung": "Ein Mord kurz vor dem Börsengang mitten im Gründer-Alltag eines Start-ups – ein Wirtschaftskrimi für alle, die wie du an Gründer- und Aufsteigergeschichten hängenbleiben.",
+  "tags": {
+   "genres": [
+    "Krimi",
+    "Wirtschaft"
+   ],
+   "stimmung": [
+    "spannend"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Wirtschaft",
+    "Krimi-Fälle"
+   ],
+   "anlass": [
+    "fürs Auto"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B017K8W5PM",
+  "audible_url": "https://www.audible.de/pd/Startupmord-Hoerbuch/B092MBMYL5",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2026-12-31"
  }
 ]
