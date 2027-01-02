@@ -3080,186 +3080,6 @@
   "aufgenommen_am": "2026-12-02"
  },
  {
-  "id": "r-B0CFFWDZNQ",
-  "asin": "B0CFFWDZNQ",
-  "titel": "Zeit für Rebellen",
-  "autor": "Olaf Schubert",
-  "sprecher": "Olaf Schubert",
-  "begruendung": "Schuberts schräg-absurde Nummer über Verführung und Rollenbilder – derselbe Hang zum Surrealen im Alltäglichen wie bei Dieter Tapperts „Midlife Crisis\", nur mit sächsischem Dauergrinsen.",
-  "tags": {
-   "genres": [
-    "Comedy"
-   ],
-   "stimmung": [
-    "skurril",
-    "witzig"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Alltag",
-    "Beziehung"
-   ],
-   "anlass": [
-    "beim Bügeln"
-   ],
-   "form": "Bühnenprogramm"
-  },
-  "aehnlich_wie": "B0CM44QPJM",
-  "audible_url": "https://www.audible.de/pd/B0CFFWDZNQ",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-12-03"
- },
- {
-  "id": "r-B01GG79MLI",
-  "asin": "B01GG79MLI",
-  "titel": "Das Abschiedskonzert",
-  "autor": "Rainald Grebe",
-  "sprecher": "Rainald Grebe",
-  "begruendung": "Anarchisches Musikkabarett zwischen Lied und Pointe – trifft denselben trockenen Grundton wie Jochen Malmsheimers „Ich bin kein Tag für eine Nacht\", nur mit Klavier im Hintergrund.",
-  "tags": {
-   "genres": [
-    "Kabarett"
-   ],
-   "stimmung": [
-    "melancholisch",
-    "skurril"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Gesellschaft",
-    "Alltag"
-   ],
-   "anlass": [
-    "beim Bügeln"
-   ],
-   "form": "Bühnenprogramm"
-  },
-  "aehnlich_wie": "B004V1ALYE",
-  "audible_url": "https://www.audible.de/pd/B01GG79MLI",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-12-03"
- },
- {
-  "id": "r-B00M0MFS0I",
-  "asin": "B00M0MFS0I",
-  "titel": "Immer ist was, weil sonst wär ja nix",
-  "autor": "Kai Magnus Sting",
-  "sprecher": "Kai Magnus Sting",
-  "begruendung": "Noch eine Ruhrpott-Nummer von Sting im Ton von „Hömma, so isset\" – pointierte Alltagsbeobachtungen mit Kohlenstaub unter den Fingernägeln.",
-  "tags": {
-   "genres": [
-    "Comedy"
-   ],
-   "stimmung": [
-    "witzig"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Ruhrpott",
-    "Alltag"
-   ],
-   "anlass": [
-    "beim Bügeln"
-   ],
-   "form": "Bühnenprogramm"
-  },
-  "aehnlich_wie": "3844539832",
-  "audible_url": "https://www.audible.de/pd/B00M0MFS0I",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-12-03"
- },
- {
-  "id": "r-B007AGMHVC",
-  "asin": "B007AGMHVC",
-  "titel": "Offen für alles und nicht ganz dicht",
-  "autor": "Florian Schroeder",
-  "sprecher": "Florian Schroeder",
-  "begruendung": "Improvisiertes Polit-Kabarett von einem der schärfsten deutschen Stimmenimitatoren – für denselben Nuhr-Appetit wie bei „Nuhr auf Tour\", nur spontaner und direkter am Zeitgeschehen.",
-  "tags": {
-   "genres": [
-    "Kabarett",
-    "Politsatire"
-   ],
-   "stimmung": [
-    "scharf",
-    "witzig"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Politik",
-    "Gesellschaft"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Bühnenprogramm"
-  },
-  "aehnlich_wie": "B0CMQWBR43",
-  "audible_url": "https://www.audible.de/pd/B007AGMHVC",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-12-03"
- },
- {
-  "id": "r-B0DVTFVFQH",
-  "asin": "B0DVTFVFQH",
-  "titel": "Zapped!",
-  "autor": "Michael Mittermeier",
-  "sprecher": "Michael Mittermeier",
-  "begruendung": "Mittermeiers Solo-Klassiker über einen TV-Junkie, der sich durchs Programm zappt – passt zu seinem Ton aus „Ich glaube, ich hatte es schon\", nur mit Grimassen und Fernbedienung statt Alltagsanekdoten.",
-  "tags": {
-   "genres": [
-    "Comedy"
-   ],
-   "stimmung": [
-    "witzig",
-    "albern"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Alltag",
-    "Gesellschaft"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Bühnenprogramm"
-  },
-  "aehnlich_wie": "3732418642",
-  "audible_url": "https://www.audible.de/pd/B0DVTFVFQH",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-12-03"
- },
- {
-  "id": "r-B004UWZC0M",
-  "asin": "B004UWZC0M",
-  "titel": "Paul Temple und der Fall Lawrence",
-  "autor": "Francis Durbridge",
-  "sprecher": "René Deltgen, Annemarie Cordes, Kurt Lieck",
-  "begruendung": "Noch ein klassisches Paul-Temple-Funkhörspiel aus den Fünfzigern – fürs selbe Krimi-Nostalgie-Gefühl wie beim Pastewka-Hörspiel „Paul Temple und der Fall Gregory\", diesmal in der Originalbesetzung.",
-  "tags": {
-   "genres": [
-    "Hörspiel",
-    "Krimi"
-   ],
-   "stimmung": [
-    "spannend",
-    "nostalgisch"
-   ],
-   "laenge": "kurz",
-   "themen": [
-    "Krimi-Fälle"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Hörspiel"
-  },
-  "aehnlich_wie": "B00OME8FE8",
-  "audible_url": "https://www.audible.de/pd/B004UWZC0M",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-12-03"
- },
- {
   "id": "r-B0DPR64WLP",
   "asin": "B0DPR64WLP",
   "titel": "Der Sohn des Greifen",
@@ -3317,158 +3137,6 @@
   "aehnlich_wie": "B0DPR64WLP",
   "audible_url": "https://www.audible.de/pd/B0DPR5424M",
   "regal": "serien-fortsetzung",
-  "aufgenommen_am": "2026-12-04"
- },
- {
-  "id": "r-B07B7NDJL9",
-  "asin": "B07B7NDJL9",
-  "titel": "Ghostsitter: Die komplette 2. Staffel",
-  "autor": "Tommy Krappweis",
-  "sprecher": "Christoph Maria Herbst, Wigald Boning, Hugo Egon Balder, Detlef Tams, Kai Taschner, Felix Strüven",
-  "begruendung": "Tom und seine Geister-Crew sind zurück – nach Staffel 1 geht der Familien-Gruselspaß mit Staffel 2 weiter, wieder mit bekannten Comedy-Stimmen.",
-  "tags": {
-   "genres": [
-    "Hörspiel",
-    "Comedy"
-   ],
-   "stimmung": [
-    "witzig",
-    "gruselig-leicht",
-    "turbulent"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Abenteuer",
-    "Familie"
-   ],
-   "anlass": [
-    "mit den Kindern"
-   ],
-   "form": "Hörspiel"
-  },
-  "aehnlich_wie": "B076CG4RZJ",
-  "audible_url": "https://www.audible.de/pd/B07B7NDJL9",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-12-04"
- },
- {
-  "id": "r-B07L96YZPM",
-  "asin": "B07L96YZPM",
-  "titel": "Ghostsitter: Die komplette 3. Staffel",
-  "autor": "Tommy Krappweis",
-  "sprecher": "Kai Taschner, Felix Strüven, Hugo Egon Balder, Christoph Maria Herbst, Paulina Rümmelein, Detlef Tams",
-  "begruendung": "Staffel 3 der Ghostsitter-Reihe – diesmal mit Zombie-Party-Chaos, falls dir Staffel 1 und 2 schon gefallen haben.",
-  "tags": {
-   "genres": [
-    "Hörspiel",
-    "Comedy"
-   ],
-   "stimmung": [
-    "witzig",
-    "gruselig-leicht",
-    "turbulent"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Abenteuer",
-    "Familie"
-   ],
-   "anlass": [
-    "mit den Kindern"
-   ],
-   "form": "Hörspiel"
-  },
-  "aehnlich_wie": "B07B7NDJL9",
-  "audible_url": "https://www.audible.de/pd/B07L96YZPM",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-12-04"
- },
- {
-  "id": "r-3958626114",
-  "asin": "3958626114",
-  "titel": "Auf den Flügeln der Angst: Zons-Thriller 4",
-  "autor": "Catherine Shepherd",
-  "sprecher": "Wolfgang Berger",
-  "begruendung": "Dein Zons-Thriller-Einstieg mit Band 1-3 bekommt Nachschub: Band 4 führt die mittelalterliche Mordserie in Zons weiter.",
-  "tags": {
-   "genres": [
-    "Krimi",
-    "Thriller"
-   ],
-   "stimmung": [
-    "spannend",
-    "düster"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Krimi-Fälle"
-   ],
-   "anlass": [
-    "fürs Auto"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B0C4FY4YSW",
-  "audible_url": "https://www.audible.de/pd/3958626114",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-12-04"
- },
- {
-  "id": "r-B0F2N7JFPR",
-  "asin": "B0F2N7JFPR",
-  "titel": "Jünger geht immer",
-  "autor": "Ellen Berg",
-  "sprecher": "Tessa Mittelstaedt",
-  "begruendung": "Eine warmherzig-freche Beziehungskomödie übers Älterwerden und Neuanfänge – ähnlich alltagsnaher Humor wie bei Jaud oder Herrmann.",
-  "tags": {
-   "genres": [
-    "Belletristik"
-   ],
-   "stimmung": [
-    "witzig",
-    "warmherzig"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Beziehung",
-    "Alltag"
-   ],
-   "anlass": [],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": null,
-  "audible_url": "https://www.audible.de/pd/B0F2N7JFPR",
-  "regal": "geschmacks-match",
-  "aufgenommen_am": "2026-12-04"
- },
- {
-  "id": "r-B0HHSFS3K2",
-  "asin": "B0HHSFS3K2",
-  "titel": "Glitzer geht immer. (K)ein Weihnachtsroman",
-  "autor": "Ellen Berg",
-  "sprecher": "Ulrike Kapfer",
-  "begruendung": "Die Fortsetzung von „Jünger geht immer\": Anne und Tom erleben ihr erstes gemeinsames Weihnachtsfest im Patchwork-Chaos – pünktlich zur Adventszeit.",
-  "tags": {
-   "genres": [
-    "Belletristik"
-   ],
-   "stimmung": [
-    "witzig",
-    "warmherzig"
-   ],
-   "laenge": "mittel",
-   "themen": [
-    "Beziehung",
-    "Alltag"
-   ],
-   "anlass": [
-    "beim Bügeln"
-   ],
-   "form": "Lesung"
-  },
-  "aehnlich_wie": "B0F2N7JFPR",
-  "audible_url": "https://www.audible.de/pd/B0HHSFS3K2",
-  "regal": "geschmacks-match",
   "aufgenommen_am": "2026-12-04"
  },
  {
@@ -7224,5 +6892,317 @@
   "audible_url": "https://www.audible.de/pd/Startupmord-Hoerbuch/B092MBMYL5",
   "regal": "geschmacks-match",
   "aufgenommen_am": "2026-12-31"
+ },
+ {
+  "id": "r-B0FBM3DFFY",
+  "asin": "B0FBM3DFFY",
+  "titel": "Tod d'Azur und Dolce Vita",
+  "autor": "Fiona Wilder",
+  "sprecher": "Anne Düe, Richard Barenberg",
+  "begruendung": "Neue Krimi-Comedy-Serie zum Einstieg: eine ehrgeizige Kommissarin und ein Taxifahrer mit Krimi-Autoren-Träumen ermitteln widerwillig zusammen zwischen Côte d’Azur und Italien — humorvoll wie „Tod unter Gurken\", nur mit mediterranem Flair.",
+  "tags": {
+   "genres": [
+    "Krimi",
+    "Comedy"
+   ],
+   "stimmung": [
+    "humorvoll",
+    "spannend",
+    "charmant"
+   ],
+   "laenge": "episch",
+   "themen": [
+    "Krimi-Fälle",
+    "Reisen"
+   ],
+   "anlass": [
+    "fürs Auto"
+   ],
+   "form": "Hörspiel"
+  },
+  "aehnlich_wie": "3844533923",
+  "audible_url": "https://www.audible.de/pd/B0FBM3DFFY",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2027-01-01"
+ },
+ {
+  "id": "r-B0BJLH7YLC",
+  "asin": "B0BJLH7YLC",
+  "titel": "Täter und Opfer",
+  "autor": "Stephan Lucas",
+  "sprecher": "Stephan Lucas",
+  "begruendung": "Nachdem „Auf der Seite des Bösen\" schon im Regal steht: derselbe Münchner Staranwalt, diesmal aus der Perspektive der Opfer — True Crime mit echtem Fachwissen statt reißerischer Effekte.",
+  "tags": {
+   "genres": [
+    "True Crime",
+    "Sachbuch"
+   ],
+   "stimmung": [
+    "ernst",
+    "nachdenklich"
+   ],
+   "laenge": "episch",
+   "themen": [
+    "Krimi-Fälle",
+    "Gesellschaft"
+   ],
+   "anlass": [
+    "lange Reise"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B088WLHDJP",
+  "audible_url": "https://www.audible.de/pd/B0BJLH7YLC",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2027-01-01"
+ },
+ {
+  "id": "r-B0G48QJ6VP",
+  "asin": "B0G48QJ6VP",
+  "titel": "Die Natur ist kein Parteimitglied",
+  "autor": "Harald Lesch, Axel Kleidon",
+  "sprecher": "Axel Kleidon, Harald Lesch",
+  "begruendung": "Nach „Was hat das Universum mit mir zu tun?\" der nächste Lesch: diesmal zusammen mit Physiker Axel Kleidon über Klimapolitik und wie die Natur wirklich funktioniert.",
+  "tags": {
+   "genres": [
+    "Sachbuch",
+    "Wissenschaft"
+   ],
+   "stimmung": [
+    "nachdenklich",
+    "pointiert"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Wissenschaft",
+    "Gesellschaft"
+   ],
+   "anlass": [],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "3955671631",
+  "audible_url": "https://www.audible.de/pd/B0G48QJ6VP",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2027-01-01"
+ },
+ {
+  "id": "r-B0FLQK8L7P",
+  "asin": "B0FLQK8L7P",
+  "titel": "EDEN - Wenn das Sterben beginnt",
+  "autor": "Marc Elsberg",
+  "sprecher": "Dietmar Wunder",
+  "begruendung": "Der neue Öko-Thriller von Elsberg, dessen „Der Fall des Präsidenten\" schon im Regal steht: ein globales Massensterben der Natur, das niemand aufhalten kann.",
+  "tags": {
+   "genres": [
+    "Thriller"
+   ],
+   "stimmung": [
+    "spannend",
+    "düster"
+   ],
+   "laenge": "episch",
+   "themen": [
+    "Wissenschaft",
+    "Gesellschaft"
+   ],
+   "anlass": [
+    "lange Reise"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "3837154653",
+  "audible_url": "https://www.audible.de/pd/B0FLQK8L7P",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2027-01-01"
+ },
+ {
+  "id": "r-B01M8JMMZJ",
+  "asin": "B01M8JMMZJ",
+  "titel": "Oberkante Unterlippe",
+  "autor": "Stefan Schwarz",
+  "sprecher": "Stefan Schwarz",
+  "begruendung": "Noch mehr pointierte Alltagsglossen von Stefan Schwarz, dessen „Wir sollten uns auch mal scheiden lassen\" schon im Regal steht — gelesen vom Autor selbst.",
+  "tags": {
+   "genres": [
+    "Comedy"
+   ],
+   "stimmung": [
+    "witzig",
+    "pointiert"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Alltag",
+    "Beziehung"
+   ],
+   "anlass": [
+    "beim Bügeln"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B01FK78TEG",
+  "audible_url": "https://www.audible.de/pd/B01M8JMMZJ",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2027-01-01"
+ },
+ {
+  "id": "r-B004UVHIM8",
+  "asin": "B004UVHIM8",
+  "titel": "Vorstadtkrokodile",
+  "autor": "Max von der Grün, Heinz Edelmann",
+  "sprecher": "Richy Müller",
+  "begruendung": "Eine Kinderbande, die zusammenhält und einen Jungen im Rollstuhl aufnimmt: spannend wie die „Drei ???\"-Fälle im Regal, aber mit mehr Herz — ein Klassiker zum gemeinsamen Hören am Samstag.",
+  "tags": {
+   "genres": [
+    "Kinder",
+    "Abenteuer"
+   ],
+   "stimmung": [
+    "spannend",
+    "warmherzig"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Abenteuer",
+    "Familie"
+   ],
+   "anlass": [
+    "mit den Kindern",
+    "fürs Auto"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B0B1QQQWVZ",
+  "audible_url": "https://www.audible.de/pd/B004UVHIM8",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2027-01-02"
+ },
+ {
+  "id": "r-B0DT4HT7P9",
+  "asin": "B0DT4HT7P9",
+  "titel": "Alles von Michel aus Lönneberga",
+  "autor": "Astrid Lindgren",
+  "sprecher": "Katja Brügger, Jonas Kirsch, June Riedeberger, Michael Prelle u. a.",
+  "begruendung": "Ein Lausbub mit Marc-Uwe-Kling-reifem Erzählwitz, nur hundert Jahre älter: Michels Streiche auf dem Hof sind der Familienklassiker zum gemeinsamen Hören, den das Känguru-Regal noch nicht kennt.",
+  "tags": {
+   "genres": [
+    "Kinder",
+    "Hörspiel"
+   ],
+   "stimmung": [
+    "witzig",
+    "warmherzig"
+   ],
+   "laenge": "episch",
+   "themen": [
+    "Familie",
+    "Alltag"
+   ],
+   "anlass": [
+    "mit den Kindern",
+    "fürs Auto"
+   ],
+   "form": "Hörspiel"
+  },
+  "aehnlich_wie": "B0CW9WXKDF",
+  "audible_url": "https://www.audible.de/pd/B0DT4HT7P9",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2027-01-02"
+ },
+ {
+  "id": "r-3837367606",
+  "asin": "3837367606",
+  "titel": "Ronja Räubertochter",
+  "autor": "Astrid Lindgren",
+  "sprecher": "Rolf Becker, Katharina von Bock, Paul-Albert Krumm",
+  "begruendung": "Von derselben Lindgren wie das schon im Regal stehende „Pippi Langstrumpf\", aber ein Waldabenteuer mit Räuberclans und einer störrischen Heldin — fürs gemeinsame Hören am Samstag.",
+  "tags": {
+   "genres": [
+    "Kinder",
+    "Abenteuer"
+   ],
+   "stimmung": [
+    "spannend",
+    "warmherzig"
+   ],
+   "laenge": "mittel",
+   "themen": [
+    "Abenteuer",
+    "Familie"
+   ],
+   "anlass": [
+    "mit den Kindern",
+    "lange Reise"
+   ],
+   "form": "Hörspiel"
+  },
+  "aehnlich_wie": "B0G48NYJ9X",
+  "audible_url": "https://www.audible.de/pd/3837367606",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2027-01-02"
+ },
+ {
+  "id": "r-B0B1QPN1KF",
+  "asin": "B0B1QPN1KF",
+  "titel": "Hanni und Nanni im Landschulheim",
+  "autor": "Enid Blyton",
+  "sprecher": "Hörspiel-Ensemble",
+  "begruendung": "Internats-Zwillinge und Streiche wie bei Bibi Blocksberg, nur im britischen Mädchenpensionat — ein weiterer Radioplay-Klassiker fürs gemeinsame Hören im Auto.",
+  "tags": {
+   "genres": [
+    "Kinder",
+    "Hörspiel"
+   ],
+   "stimmung": [
+    "witzig",
+    "warmherzig"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Familie",
+    "Alltag"
+   ],
+   "anlass": [
+    "mit den Kindern",
+    "fürs Auto"
+   ],
+   "form": "Hörspiel"
+  },
+  "aehnlich_wie": "B004JVIGWK",
+  "audible_url": "https://www.audible.de/pd/B0B1QPN1KF",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2027-01-02"
+ },
+ {
+  "id": "r-B008M4AIBW",
+  "asin": "B008M4AIBW",
+  "titel": "Urmel aus dem Eis",
+  "autor": "Max Kruse",
+  "sprecher": "Dirk Bach",
+  "begruendung": "Sprechende Tiere und Inselabenteuer wie bei Benjamin Blümchen, gelesen von Dirk Bach in seiner legendären Paraderolle — ein weiterer Familienklassiker zum gemeinsamen Hören.",
+  "tags": {
+   "genres": [
+    "Kinder",
+    "Tiere"
+   ],
+   "stimmung": [
+    "witzig",
+    "warmherzig"
+   ],
+   "laenge": "kurz",
+   "themen": [
+    "Tiere",
+    "Abenteuer"
+   ],
+   "anlass": [
+    "mit den Kindern",
+    "fürs Auto"
+   ],
+   "form": "Lesung"
+  },
+  "aehnlich_wie": "B006TCIUXC",
+  "audible_url": "https://www.audible.de/pd/B008M4AIBW",
+  "regal": "geschmacks-match",
+  "aufgenommen_am": "2027-01-02"
  }
 ]
